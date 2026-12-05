@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Portfólio de Mel Monastier: artista digital, UI Designer e Character Designer.">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Portfólio Mel Monastier</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500..800;1,6..96,500..700&family=Outfit:wght@300..700&display=swap">
+<style>
+/* Visual escuro único: menu espaçado, títulos Bodoni, retrato recortado, galeria inclinada, bolhas laranja */
+:root{
+  --bg:#000000; --fg:#ffffff; --muted:#c4bbb5; --laranja:#ff6a00; --sobre-laranja:#ffffff; --laranja-fundo:#c24a00;
+  --grao:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27180%27%20height%3D%27180%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.8%27%20numOctaves%3D%273%27%20stitchTiles%3D%27stitch%27%2F%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27180%27%20height%3D%27180%27%20filter%3D%27url%28%23n%29%27%20opacity%3D%27.16%27%2F%3E%3C%2Fsvg%3E");
+  --tinta:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20600%20240%27%20preserveAspectRatio%3D%27none%27%3E%3Cpolygon%20fill%3D%27%23b8440a%27%20points%3D%2714%2C9%2023%2C6%2032%2C14%2041%2C5%2050%2C12%2059%2C9%2068%2C5%2077%2C12%2086%2C5%2095%2C11%20104%2C5%20113%2C5%20122%2C10%20131%2C16%20140%2C6%20149%2C7%20158%2C13%20167%2C18%20176%2C13%20185%2C10%20194%2C19%20203%2C5%20212%2C17%20221%2C8%20230%2C6%20239%2C6%20248%2C9%20257%2C16%20266%2C7%20275%2C13%20284%2C14%20293%2C10%20302%2C12%20311%2C5%20320%2C5%20329%2C7%20338%2C14%20347%2C10%20356%2C9%20365%2C13%20374%2C11%20383%2C8%20392%2C16%20401%2C14%20410%2C8%20419%2C13%20428%2C12%20437%2C17%20446%2C15%20455%2C8%20464%2C19%20473%2C6%20482%2C10%20491%2C15%20500%2C6%20509%2C11%20518%2C5%20527%2C14%20536%2C15%20545%2C13%20554%2C17%20563%2C9%20572%2C14%20581%2C13%20587%2C14%20585%2C23%20592%2C32%20594%2C41%20586%2C50%20589%2C59%20578%2C68%20590%2C77%20589%2C86%20595%2C95%20592%2C104%20582%2C113%20584%2C122%20589%2C131%20577%2C140%20585%2C149%20580%2C158%20579%2C167%20578%2C176%20591%2C185%20579%2C194%20581%2C203%20584%2C212%20593%2C221%20586%2C222%20577%2C228%20568%2C230%20559%2C235%20550%2C234%20541%2C235%20532%2C225%20523%2C228%20514%2C227%20505%2C235%20496%2C236%20487%2C223%20478%2C224%20469%2C225%20460%2C225%20451%2C229%20442%2C230%20433%2C225%20424%2C221%20415%2C228%20406%2C227%20397%2C230%20388%2C236%20379%2C232%20370%2C229%20361%2C231%20352%2C232%20343%2C222%20334%2C235%20325%2C233%20316%2C235%20307%2C234%20298%2C227%20289%2C227%20280%2C223%20271%2C231%20262%2C222%20253%2C222%20244%2C224%20235%2C224%20226%2C226%20217%2C222%20208%2C221%20199%2C223%20190%2C223%20181%2C227%20172%2C221%20163%2C235%20154%2C231%20145%2C223%20136%2C225%20127%2C227%20118%2C227%20109%2C223%20100%2C235%2091%2C237%2082%2C228%2073%2C229%2064%2C222%2055%2C223%2046%2C226%2037%2C225%2028%2C234%2019%2C224%205%2C228%2022%2C219%2015%2C210%208%2C201%2015%2C192%205%2C183%2015%2C174%2023%2C165%2021%2C156%2018%2C147%2010%2C138%2012%2C129%208%2C120%2019%2C111%2015%2C102%2019%2C93%2011%2C84%209%2C75%2020%2C66%2023%2C57%2020%2C48%2020%2C39%2020%2C30%2018%2C21%27%2F%3E%3Crect%20x%3D%27136%27%20y%3D%2769%27%20width%3D%27166%27%20height%3D%271.4%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%2734%27%20y%3D%2725%27%20width%3D%27111%27%20height%3D%271.7%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27119%27%20y%3D%27195%27%20width%3D%27128%27%20height%3D%271.6%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27390%27%20y%3D%27107%27%20width%3D%27133%27%20height%3D%270.9%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%2772%27%20y%3D%2776%27%20width%3D%27160%27%20height%3D%271.2%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27124%27%20y%3D%27141%27%20width%3D%2740%27%20height%3D%271.7%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27354%27%20y%3D%27106%27%20width%3D%2761%27%20height%3D%272.3%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%2781%27%20y%3D%27117%27%20width%3D%2791%27%20height%3D%271.7%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27111%27%20y%3D%27129%27%20width%3D%27125%27%20height%3D%271.0%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27389%27%20y%3D%27119%27%20width%3D%27158%27%20height%3D%271.5%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%2763%27%20y%3D%27203%27%20width%3D%2780%27%20height%3D%271.1%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%2785%27%20y%3D%2725%27%20width%3D%2778%27%20height%3D%271.9%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27258%27%20y%3D%27185%27%20width%3D%2777%27%20height%3D%271.9%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27325%27%20y%3D%27139%27%20width%3D%27129%27%20height%3D%271.1%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27300%27%20y%3D%2751%27%20width%3D%2745%27%20height%3D%270.8%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27391%27%20y%3D%27184%27%20width%3D%2766%27%20height%3D%271.7%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%2791%27%20y%3D%27129%27%20width%3D%2789%27%20height%3D%272.3%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27128%27%20y%3D%2725%27%20width%3D%27104%27%20height%3D%271.2%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27276%27%20y%3D%2779%27%20width%3D%27123%27%20height%3D%271.3%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27234%27%20y%3D%2751%27%20width%3D%2755%27%20height%3D%272.4%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27201%27%20y%3D%27135%27%20width%3D%27147%27%20height%3D%272.3%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27276%27%20y%3D%2751%27%20width%3D%2778%27%20height%3D%271.7%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%2729%27%20y%3D%27130%27%20width%3D%2786%27%20height%3D%271.9%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27417%27%20y%3D%27222%27%20width%3D%2778%27%20height%3D%271.1%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27262%27%20y%3D%27176%27%20width%3D%2770%27%20height%3D%271.8%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3Crect%20x%3D%27186%27%20y%3D%27192%27%20width%3D%27163%27%20height%3D%272.2%27%20fill%3D%27%238e3004%27%20opacity%3D%27.45%27%2F%3E%3C%2Fsvg%3E");
+  --respingo:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20300%20240%27%20fill%3D%27%23e2560f%27%3E%3Ccircle%20cx%3D%27222%27%20cy%3D%27137%27%20r%3D%270.6%27%20opacity%3D%270.50%27%2F%3E%3Ccircle%20cx%3D%27179%27%20cy%3D%2758%27%20r%3D%271.5%27%20opacity%3D%270.77%27%2F%3E%3Ccircle%20cx%3D%27218%27%20cy%3D%2782%27%20r%3D%271.9%27%20opacity%3D%270.63%27%2F%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%27100%27%20r%3D%271.0%27%20opacity%3D%270.64%27%2F%3E%3Ccircle%20cx%3D%2747%27%20cy%3D%27118%27%20r%3D%272.8%27%20opacity%3D%270.83%27%2F%3E%3Ccircle%20cx%3D%27208%27%20cy%3D%2794%27%20r%3D%271.5%27%20opacity%3D%270.87%27%2F%3E%3Ccircle%20cx%3D%27185%27%20cy%3D%2787%27%20r%3D%270.6%27%20opacity%3D%270.59%27%2F%3E%3Ccircle%20cx%3D%27205%27%20cy%3D%27118%27%20r%3D%270.6%27%20opacity%3D%270.72%27%2F%3E%3Ccircle%20cx%3D%27193%27%20cy%3D%2722%27%20r%3D%270.6%27%20opacity%3D%270.74%27%2F%3E%3Ccircle%20cx%3D%27155%27%20cy%3D%2786%27%20r%3D%276.1%27%20opacity%3D%270.88%27%2F%3E%3Ccircle%20cx%3D%27194%27%20cy%3D%27202%27%20r%3D%270.8%27%20opacity%3D%270.62%27%2F%3E%3Ccircle%20cx%3D%27268%27%20cy%3D%27100%27%20r%3D%270.6%27%20opacity%3D%270.59%27%2F%3E%3Ccircle%20cx%3D%27123%27%20cy%3D%27101%27%20r%3D%270.6%27%20opacity%3D%270.53%27%2F%3E%3Ccircle%20cx%3D%27168%27%20cy%3D%2797%27%20r%3D%271.4%27%20opacity%3D%270.59%27%2F%3E%3Ccircle%20cx%3D%27216%27%20cy%3D%27109%27%20r%3D%272.0%27%20opacity%3D%270.63%27%2F%3E%3Ccircle%20cx%3D%27309%27%20cy%3D%27151%27%20r%3D%274.1%27%20opacity%3D%270.88%27%2F%3E%3Ccircle%20cx%3D%27202%27%20cy%3D%27124%27%20r%3D%270.6%27%20opacity%3D%270.78%27%2F%3E%3Ccircle%20cx%3D%27166%27%20cy%3D%27126%27%20r%3D%270.9%27%20opacity%3D%270.85%27%2F%3E%3Ccircle%20cx%3D%27187%27%20cy%3D%2777%27%20r%3D%270.6%27%20opacity%3D%270.86%27%2F%3E%3Ccircle%20cx%3D%2797%27%20cy%3D%2778%27%20r%3D%270.6%27%20opacity%3D%270.38%27%2F%3E%3Ccircle%20cx%3D%27149%27%20cy%3D%2766%27%20r%3D%270.6%27%20opacity%3D%270.87%27%2F%3E%3Ccircle%20cx%3D%27108%27%20cy%3D%2751%27%20r%3D%270.6%27%20opacity%3D%270.82%27%2F%3E%3Ccircle%20cx%3D%27265%27%20cy%3D%27137%27%20r%3D%271.0%27%20opacity%3D%270.54%27%2F%3E%3Ccircle%20cx%3D%2758%27%20cy%3D%2775%27%20r%3D%270.6%27%20opacity%3D%270.42%27%2F%3E%3Ccircle%20cx%3D%27132%27%20cy%3D%27100%27%20r%3D%270.6%27%20opacity%3D%270.44%27%2F%3E%3Ccircle%20cx%3D%27203%27%20cy%3D%27113%27%20r%3D%270.7%27%20opacity%3D%270.52%27%2F%3E%3Ccircle%20cx%3D%27173%27%20cy%3D%2772%27%20r%3D%271.2%27%20opacity%3D%270.45%27%2F%3E%3Ccircle%20cx%3D%27164%27%20cy%3D%27111%27%20r%3D%270.6%27%20opacity%3D%270.36%27%2F%3E%3Ccircle%20cx%3D%27163%27%20cy%3D%2755%27%20r%3D%270.6%27%20opacity%3D%270.61%27%2F%3E%3Ccircle%20cx%3D%27193%27%20cy%3D%2797%27%20r%3D%274.6%27%20opacity%3D%270.59%27%2F%3E%3Ccircle%20cx%3D%2771%27%20cy%3D%27107%27%20r%3D%270.8%27%20opacity%3D%270.63%27%2F%3E%3Ccircle%20cx%3D%27114%27%20cy%3D%27-0%27%20r%3D%270.7%27%20opacity%3D%270.81%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%2750%27%20r%3D%270.8%27%20opacity%3D%270.54%27%2F%3E%3Ccircle%20cx%3D%27196%27%20cy%3D%27112%27%20r%3D%270.6%27%20opacity%3D%270.76%27%2F%3E%3Ccircle%20cx%3D%27169%27%20cy%3D%27129%27%20r%3D%270.6%27%20opacity%3D%270.81%27%2F%3E%3Ccircle%20cx%3D%27223%27%20cy%3D%2762%27%20r%3D%270.7%27%20opacity%3D%270.48%27%2F%3E%3Ccircle%20cx%3D%27155%27%20cy%3D%27148%27%20r%3D%270.6%27%20opacity%3D%270.60%27%2F%3E%3Ccircle%20cx%3D%27159%27%20cy%3D%27207%27%20r%3D%278.7%27%20opacity%3D%270.65%27%2F%3E%3Ccircle%20cx%3D%27175%27%20cy%3D%27209%27%20r%3D%270.7%27%20opacity%3D%270.55%27%2F%3E%3Ccircle%20cx%3D%27221%27%20cy%3D%27105%27%20r%3D%271.1%27%20opacity%3D%270.63%27%2F%3E%3Ccircle%20cx%3D%27189%27%20cy%3D%27150%27%20r%3D%270.6%27%20opacity%3D%270.50%27%2F%3E%3Ccircle%20cx%3D%27214%27%20cy%3D%27127%27%20r%3D%270.6%27%20opacity%3D%270.36%27%2F%3E%3Ccircle%20cx%3D%27157%27%20cy%3D%27132%27%20r%3D%271.7%27%20opacity%3D%270.64%27%2F%3E%3Ccircle%20cx%3D%27170%27%20cy%3D%2746%27%20r%3D%273.0%27%20opacity%3D%270.83%27%2F%3E%3Ccircle%20cx%3D%27134%27%20cy%3D%27128%27%20r%3D%279.1%27%20opacity%3D%270.43%27%2F%3E%3Ccircle%20cx%3D%27158%27%20cy%3D%2748%27%20r%3D%270.6%27%20opacity%3D%270.81%27%2F%3E%3Ccircle%20cx%3D%27227%27%20cy%3D%2770%27%20r%3D%273.2%27%20opacity%3D%270.80%27%2F%3E%3Ccircle%20cx%3D%27211%27%20cy%3D%27142%27%20r%3D%271.2%27%20opacity%3D%270.81%27%2F%3E%3Ccircle%20cx%3D%27203%27%20cy%3D%2735%27%20r%3D%271.6%27%20opacity%3D%270.84%27%2F%3E%3Ccircle%20cx%3D%27137%27%20cy%3D%2749%27%20r%3D%270.6%27%20opacity%3D%270.37%27%2F%3E%3Ccircle%20cx%3D%27203%27%20cy%3D%27133%27%20r%3D%270.6%27%20opacity%3D%270.81%27%2F%3E%3Ccircle%20cx%3D%27102%27%20cy%3D%2785%27%20r%3D%272.0%27%20opacity%3D%270.72%27%2F%3E%3Ccircle%20cx%3D%27166%27%20cy%3D%27105%27%20r%3D%274.2%27%20opacity%3D%270.76%27%2F%3E%3Ccircle%20cx%3D%27106%27%20cy%3D%27104%27%20r%3D%272.3%27%20opacity%3D%270.39%27%2F%3E%3Ccircle%20cx%3D%27167%27%20cy%3D%2775%27%20r%3D%270.6%27%20opacity%3D%270.50%27%2F%3E%3Ccircle%20cx%3D%27165%27%20cy%3D%2778%27%20r%3D%273.3%27%20opacity%3D%270.89%27%2F%3E%3Ccircle%20cx%3D%27119%27%20cy%3D%27106%27%20r%3D%271.1%27%20opacity%3D%270.73%27%2F%3E%3Ccircle%20cx%3D%27178%27%20cy%3D%2750%27%20r%3D%272.1%27%20opacity%3D%270.39%27%2F%3E%3Ccircle%20cx%3D%27194%27%20cy%3D%27129%27%20r%3D%273.3%27%20opacity%3D%270.52%27%2F%3E%3Ccircle%20cx%3D%27162%27%20cy%3D%27102%27%20r%3D%270.6%27%20opacity%3D%270.50%27%2F%3E%3Ccircle%20cx%3D%27132%27%20cy%3D%2751%27%20r%3D%272.5%27%20opacity%3D%270.51%27%2F%3E%3Ccircle%20cx%3D%27112%27%20cy%3D%27100%27%20r%3D%271.0%27%20opacity%3D%270.42%27%2F%3E%3Ccircle%20cx%3D%27197%27%20cy%3D%2788%27%20r%3D%278.8%27%20opacity%3D%270.86%27%2F%3E%3Ccircle%20cx%3D%27227%27%20cy%3D%27110%27%20r%3D%274.7%27%20opacity%3D%270.88%27%2F%3E%3Ccircle%20cx%3D%27131%27%20cy%3D%27115%27%20r%3D%270.6%27%20opacity%3D%270.87%27%2F%3E%3Ccircle%20cx%3D%27187%27%20cy%3D%27156%27%20r%3D%270.6%27%20opacity%3D%270.64%27%2F%3E%3Ccircle%20cx%3D%27197%27%20cy%3D%2799%27%20r%3D%274.7%27%20opacity%3D%270.63%27%2F%3E%3Ccircle%20cx%3D%27231%27%20cy%3D%2764%27%20r%3D%270.6%27%20opacity%3D%270.84%27%2F%3E%3Ccircle%20cx%3D%27158%27%20cy%3D%27106%27%20r%3D%270.6%27%20opacity%3D%270.62%27%2F%3E%3Ccircle%20cx%3D%27128%27%20cy%3D%27115%27%20r%3D%270.6%27%20opacity%3D%270.54%27%2F%3E%3Ccircle%20cx%3D%27130%27%20cy%3D%27175%27%20r%3D%270.6%27%20opacity%3D%270.76%27%2F%3E%3Ccircle%20cx%3D%27184%27%20cy%3D%2788%27%20r%3D%277.2%27%20opacity%3D%270.74%27%2F%3E%3Ccircle%20cx%3D%27205%27%20cy%3D%2786%27%20r%3D%270.8%27%20opacity%3D%270.57%27%2F%3E%3Ccircle%20cx%3D%27239%27%20cy%3D%27105%27%20r%3D%270.8%27%20opacity%3D%270.59%27%2F%3E%3Ccircle%20cx%3D%27167%27%20cy%3D%27117%27%20r%3D%270.6%27%20opacity%3D%270.81%27%2F%3E%3Ccircle%20cx%3D%27143%27%20cy%3D%27196%27%20r%3D%270.6%27%20opacity%3D%270.50%27%2F%3E%3Ccircle%20cx%3D%27136%27%20cy%3D%27103%27%20r%3D%270.8%27%20opacity%3D%270.88%27%2F%3E%3Ccircle%20cx%3D%27241%27%20cy%3D%2756%27%20r%3D%272.0%27%20opacity%3D%270.85%27%2F%3E%3Ccircle%20cx%3D%27231%27%20cy%3D%2787%27%20r%3D%273.0%27%20opacity%3D%270.38%27%2F%3E%3Ccircle%20cx%3D%27164%27%20cy%3D%2761%27%20r%3D%273.5%27%20opacity%3D%270.70%27%2F%3E%3Ccircle%20cx%3D%27166%27%20cy%3D%27117%27%20r%3D%277.2%27%20opacity%3D%270.42%27%2F%3E%3Ccircle%20cx%3D%27123%27%20cy%3D%27111%27%20r%3D%270.7%27%20opacity%3D%270.76%27%2F%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27100%27%20r%3D%272.3%27%20opacity%3D%270.52%27%2F%3E%3Ccircle%20cx%3D%27121%27%20cy%3D%2791%27%20r%3D%270.6%27%20opacity%3D%270.44%27%2F%3E%3Ccircle%20cx%3D%27200%27%20cy%3D%27189%27%20r%3D%271.1%27%20opacity%3D%270.47%27%2F%3E%3Ccircle%20cx%3D%27315%27%20cy%3D%2730%27%20r%3D%271.0%27%20opacity%3D%270.43%27%2F%3E%3Ccircle%20cx%3D%27178%27%20cy%3D%27121%27%20r%3D%270.7%27%20opacity%3D%270.40%27%2F%3E%3Ccircle%20cx%3D%27173%27%20cy%3D%27136%27%20r%3D%271.5%27%20opacity%3D%270.84%27%2F%3E%3Ccircle%20cx%3D%27170%27%20cy%3D%2764%27%20r%3D%270.9%27%20opacity%3D%270.64%27%2F%3E%3Ccircle%20cx%3D%27136%27%20cy%3D%27130%27%20r%3D%270.6%27%20opacity%3D%270.50%27%2F%3E%3Crect%20x%3D%27190%27%20y%3D%27103%27%20width%3D%273%27%20height%3D%2750%27%20rx%3D%271.5%27%20opacity%3D%27.7%27%2F%3E%3Crect%20x%3D%27100%27%20y%3D%2799%27%20width%3D%273%27%20height%3D%2731%27%20rx%3D%271.5%27%20opacity%3D%27.7%27%2F%3E%3Crect%20x%3D%27241%27%20y%3D%27128%27%20width%3D%273%27%20height%3D%2742%27%20rx%3D%271.5%27%20opacity%3D%27.7%27%2F%3E%3Crect%20x%3D%27135%27%20y%3D%27118%27%20width%3D%273%27%20height%3D%2737%27%20rx%3D%271.5%27%20opacity%3D%27.7%27%2F%3E%3Crect%20x%3D%27217%27%20y%3D%2772%27%20width%3D%273%27%20height%3D%2719%27%20rx%3D%271.5%27%20opacity%3D%27.7%27%2F%3E%3C%2Fsvg%3E");
+  --titulo:"Bodoni Moda","Didot",Georgia,serif; --texto:"Outfit","Century Gothic",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--texto);font-weight:300;font-size:18px;line-height:1.65}
+#gas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse 90% 55% at 50% 112%,rgba(255,106,0,.3),rgba(255,106,0,0) 70%)}
+.pagina{position:relative;z-index:1;max-width:1240px;margin:0 auto;
+  padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+a:focus-visible,button:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+
+.topo{display:grid;grid-template-columns:1fr auto 1fr;grid-template-areas:"menu marca social";align-items:center;gap:16px;padding-block:28px}
+.menu,.social,.sub,.ir{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.menu{grid-area:menu;display:flex;flex-wrap:wrap;gap:8px 34px}
+.menu span{cursor:default;opacity:.7}
+.menu a{color:var(--fg);text-decoration:none;padding-bottom:3px;border-bottom:2px solid transparent}
+.menu a[aria-current]{border-bottom-color:var(--laranja)}
+.marca{grid-area:marca;width:46px;height:46px;fill:var(--laranja)}
+.direita{grid-area:social;justify-self:end;display:flex;align-items:center;gap:20px}
+.social{color:var(--fg);text-decoration:none}
+.idiomas{display:flex;gap:4px}
+.idiomas button{padding:4px 9px;border:1.5px solid transparent;border-radius:99px;background:none;color:var(--fg);font:600 12px var(--texto);letter-spacing:.1em;cursor:pointer}
+.idiomas button[aria-pressed="true"]{border-color:var(--laranja);background:var(--laranja-fundo)}
+
+h1{margin:0;font-family:var(--titulo);font-weight:750;font-size:clamp(52px,7.8vw,108px);line-height:.98;letter-spacing:-.01em;text-wrap:balance}
+h1 em{display:block;font-weight:500;font-size:.46em;line-height:1.5;color:var(--laranja)}
+h1,.cargo,.sobre{text-shadow:0 0 6px #000,0 0 16px #000}
+
+/* Início */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center;padding-block:8px 110px}
+.figura{position:relative;justify-self:center;margin:0;width:min(100%,460px)}
+.figura::before{content:"";position:absolute;inset:-4% -14% 8%;background:radial-gradient(closest-side,rgba(255,106,0,.55),rgba(255,106,0,.14) 60%,rgba(255,106,0,0))}
+.figura::after{content:"";position:absolute;width:78%;aspect-ratio:1;left:11%;top:1%;border:1.5px solid rgba(255,106,0,.75);border-radius:50%}
+.figura img{position:relative;z-index:1;display:block;width:100%;height:auto}
+.cargo{margin:26px 0 0;font-size:clamp(20px,2.1vw,26px);font-weight:500;line-height:1.35;text-wrap:balance}
+.sobre{margin:18px 0 0;max-width:52ch;color:var(--muted)}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:18px 34px;margin-top:34px}
+.botao{display:inline-block;padding:16px 36px;background:var(--laranja-fundo);color:var(--sobre-laranja);font-weight:600;text-decoration:none}
+.ir{color:var(--fg);text-decoration:none}
+
+/* Artes digitais: abertura como créditos de filme + uma prancha por arte (arte grande, título e detalhes) */
+.artes{padding-block:0 110px}
+.sub{display:flex;flex-wrap:wrap;gap:8px 30px;margin-bottom:22px;color:var(--muted)}
+.sub a{color:inherit;text-decoration:none}
+.sub [aria-current]{color:var(--laranja)}
+.sub span{opacity:.55;cursor:default}
+.credito{display:flex;align-items:center;justify-content:center;gap:14px;margin:0;font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.3em;text-transform:uppercase}
+.credito::before,.credito::after{content:"";flex:0 0 44px;height:1px;background:currentColor;opacity:.7}
+.abertura{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;text-align:center;padding:60px 28px 56px;border-radius:6px;
+  background:var(--grao),radial-gradient(ellipse at 50% 45%,#3b3f33,#12130e 78%)}
+.abertura::before{content:"";position:absolute;z-index:-1;top:22px;bottom:22px;left:50%;width:min(780px,94%);transform:translateX(-50%);background:var(--tinta) center/100% 100% no-repeat}
+.abertura::after{content:"";position:absolute;z-index:-1;inset:0;background:var(--respingo) left 2% bottom 0/270px no-repeat,var(--respingo) right 2% top 0/220px no-repeat}
+.abertura h1{margin:12px 0 14px;font-size:clamp(40px,7vw,94px);text-transform:uppercase;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.abertura-desc{margin:0;max-width:46ch;line-height:1.5;font-weight:400}
+.dica{margin:26px 0 0;text-align:center;color:var(--muted);font-size:15px}
+.prancha{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);grid-template-areas:"arte cab" "arte detalhes";grid-template-rows:1fr auto;gap:22px 30px;
+  margin-top:26px;padding:30px;border-radius:6px;
+  background:var(--respingo) left -95px bottom -85px/270px no-repeat,var(--grao),radial-gradient(ellipse at 35% 45%,#34372c,#11120d 80%)}
+.prancha:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);grid-template-areas:"cab arte" "detalhes arte";background-position:right -95px bottom -85px,0 0,0 0}
+.cab{grid-area:cab;align-self:center;min-width:0}
+.cab .credito{justify-content:flex-start;color:var(--muted)}
+.cab .credito::before{display:none}
+.cab h2{margin:14px 0 0;font:700 clamp(28px,3.1vw,40px)/1.1 var(--titulo);text-transform:uppercase;text-wrap:balance;overflow-wrap:break-word}
+.obra{grid-area:arte;align-self:center;display:block;width:100%;min-width:0;padding:0;border:0;border-radius:3px;background:none;cursor:pointer;line-height:0;box-shadow:0 16px 44px rgba(0,0,0,.65)}
+.obra img{display:block;width:100%;height:auto;border-radius:3px}
+.detalhes{grid-area:detalhes;align-self:end;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.detalhes img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid rgba(233,227,211,.28)}
+.ferramenta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px 48px;align-items:center;margin-top:56px;padding:36px 40px;border-radius:6px;
+  background:linear-gradient(100deg,#c24a00 0%,#a33c00 20%,#561b00 42%,#120400 100%)}
+.ferramenta h2{margin:0;font:700 clamp(36px,4.4vw,56px)/1 var(--titulo);color:var(--sobre-laranja)}
+.ferramenta p{margin:0;max-width:62ch}
+
+/* Ficha da arte (pop-up) */
+body:has(.ficha[open]){overflow:hidden}
+.ficha{width:min(1160px,calc(100vw - 28px));max-width:none;max-height:calc(100% - 28px);padding:0;overflow:auto;
+  border:1.5px solid var(--laranja);border-radius:16px;background:#000;color:var(--fg);
+  box-shadow:0 0 40px 6px rgba(255,106,0,.55),0 0 120px 30px rgba(255,106,0,.3)}
+.ficha::backdrop{background:rgba(0,0,0,.88)}
+.ficha[open]{animation:pop .4s cubic-bezier(.34,1.6,.64,1)}
+@keyframes pop{from{opacity:0;transform:scale(.84)}to{opacity:1;transform:scale(1)}}
+.ficha-caixa{position:relative;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);outline:none}
+.ficha-texto{display:flex;flex-direction:column;padding:44px 30px 30px;
+  background:linear-gradient(180deg,#120400 0%,#2e0c00 28%,#641f00 55%,#993500 78%,#c24a00 100%)}
+.ficha h2{margin:0 0 18px;font:700 clamp(34px,3.6vw,46px)/1.08 var(--titulo);text-wrap:balance}
+.ficha p{margin:0;font-size:18px;line-height:1.6}
+.ficha dl{margin:auto 0 0;padding-top:44px;color:var(--sobre-laranja);font-weight:500}
+.ficha dl div{display:flex;justify-content:space-between;gap:14px;padding-block:9px;border-top:1px solid rgba(255,255,255,.45)}
+.ficha dt{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;align-self:center}
+.ficha dd{margin:0}
+.ficha-arte{display:flex;align-items:center;justify-content:center;min-width:0}
+.ficha-arte img{display:block;width:100%;height:auto;max-height:calc(100vh - 34px);object-fit:contain}
+.fechar{position:absolute;z-index:2;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--laranja);
+  background:rgba(0,0,0,.85);color:var(--fg);font:400 26px/1 var(--texto);cursor:pointer}
+
+/* Música */
+.som{position:fixed;z-index:5;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  display:flex;align-items:center;gap:10px;padding:11px 18px;border:1.5px solid var(--laranja);border-radius:99px;
+  background:rgba(0,0,0,.85);color:var(--fg);font:500 15px var(--texto);cursor:pointer}
+.som i{display:flex;align-items:flex-end;gap:3px;height:14px}
+.som b{width:3px;height:5px;background:var(--laranja)}
+.som[aria-pressed="true"] b{animation:eq .7s ease-in-out infinite alternate}
+.som b:nth-child(2){animation-delay:-.45s}.som b:nth-child(3){animation-delay:-.2s}
+@keyframes eq{from{height:4px}to{height:14px}}
+
+/* Pop-up brilhante ao passar o mouse (ou ao navegar pelo teclado) */
+.menu a,.sub a,.social,.ir,.botao,.som,.obra,.fechar,.idiomas button{transition:transform .3s cubic-bezier(.34,2,.64,1),box-shadow .3s ease,text-shadow .3s ease,color .2s}
+.menu a,.sub a,.ir,.botao{display:inline-block}
+.menu a:hover,.menu a:focus-visible,.sub a:hover,.sub a:focus-visible,.social:hover,.social:focus-visible,.ir:hover,.ir:focus-visible{
+  color:#fff3e6;text-shadow:0 0 4px #ffb066,0 0 12px #ff6a00,0 0 26px #ff6a00;transform:translateY(-3px) scale(1.12)}
+.botao:hover,.botao:focus-visible,.som:hover,.som:focus-visible,.fechar:hover,.fechar:focus-visible,.idiomas button:hover,.idiomas button:focus-visible{
+  transform:translateY(-3px) scale(1.08);box-shadow:0 0 0 2px #ffd2a8,0 0 22px 5px rgba(255,106,0,.85),0 0 52px 12px rgba(255,106,0,.45)}
+.obra:hover,.obra:focus-visible{position:relative;z-index:2;transform:translateY(-6px) scale(1.025);
+  box-shadow:0 0 0 2px #ffb066,0 0 28px 6px rgba(255,106,0,.8),0 0 72px 16px rgba(255,106,0,.38)}
+
+@media (max-width:800px){
+  .abertura{padding:52px 24px 48px}
+  .abertura::after{background-size:150px,130px}
+  .prancha,.prancha:nth-of-type(even){grid-template-columns:minmax(0,1fr);grid-template-areas:"cab" "arte" "detalhes";grid-template-rows:auto;gap:16px;padding:18px 14px}
+  .cab{text-align:center}
+  .cab .credito{justify-content:center}
+  .cab .credito::before{display:block}
+  .detalhes{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .direita{gap:12px}
+  .ferramenta{grid-template-columns:minmax(0,1fr);padding:30px 22px;background:linear-gradient(180deg,#c24a00 0%,#a33c00 20%,#561b00 48%,#120400 100%)}
+  .ficha-caixa{grid-template-columns:minmax(0,1fr)}
+  .ficha-arte{order:-1}
+  .ficha-texto{padding:26px 22px}
+  .ficha dl{padding-top:30px}
+  .som{padding:8px 14px;font-size:13px}
+  .topo{grid-template-columns:1fr auto;grid-template-areas:"marca social" "menu menu";padding-block:20px}
+  .marca{justify-self:start}
+  .menu{justify-content:center;gap:8px 26px}
+  .hero{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:20px 100px;text-align:center}
+  .figura{width:min(82%,340px)}
+  .sobre{margin-inline:auto}
+  .acoes{justify-content:center}
+  .artes{text-align:center}
+  .sub{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  .menu a,.sub a,.social,.ir,.botao,.som,.obra,.fechar,.idiomas button{transition:none}
+  .menu a:hover,.sub a:hover,.social:hover,.ir:hover,.botao:hover,.som:hover,.obra:hover,.fechar:hover,.idiomas button:hover{transform:none}
+  .ficha[open]{animation:none}
+  .som[aria-pressed="true"] b{animation:none;height:11px}
+}
+</style>
+</head>
+<body>
+
+
+<canvas id="gas" aria-hidden="true"></canvas>
+
+<div class="pagina">
+  <header class="topo">
+    <nav class="menu" aria-label="Menu">
+      <a href="#inicio" data-pagina="inicio" aria-current="page" data-i18n="inicio">Início</a>
+      <span title="Em breve" data-i18n="sobre" data-i18n-title="emBreve">Sobre</span>
+      <a href="#artes-digitais" data-pagina="artes-digitais" data-i18n="portfolio">Portfólio</a>
+    </nav>
+    <svg class="marca" viewBox="0 0 48 48" role="img" aria-label="Marca de bolhas" data-i18n-aria="marca">
+      <circle cx="18" cy="31" r="14"/><circle cx="35" cy="17" r="8.5"/><circle cx="24" cy="6" r="4.5"/>
+    </svg>
+    <div class="direita">
+      <div class="idiomas" role="group" aria-label="Idioma" data-i18n-aria="idioma">
+        <button type="button" data-lang="pt" lang="pt-BR" aria-pressed="true">PT</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="social" href="https://www.linkedin.com/in/mel-lima-monastier-coelho-10b433363" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </header>
+
+  <main class="hero" id="inicio">
+    <figure class="figura">
+      <img src="img/retrato.webp" width="971" height="1500" alt="Retrato de Mel Monastier em preto e branco" data-i18n-alt="retrato">
+    </figure>
+    <div>
+      <h1><em data-i18n="ola">Olá, sou</em> Mel Monastier</h1>
+      <p class="cargo" data-i18n="cargo">Artista digital, UI Designer e Character Designer em São Paulo</p>
+      <p class="sobre" data-i18n="bio">Crio personagens, skins, acessórios e interfaces para jogos, como no Crimson Catastrophe, um terror assimétrico do Roblox. Estudo Artes Visuais na Belas Artes, tenho formação em Design Gráfico pela FIAP e sou apaixonada por arte, design e aprendizado contínuo. Inglês fluente e disponível para trabalho remoto.</p>
+      <div class="acoes">
+        <a class="botao" href="https://www.linkedin.com/in/mel-lima-monastier-coelho-10b433363" target="_blank" rel="noopener" data-i18n="falar">Falar comigo</a>
+        <a class="ir" href="#artes-digitais" data-i18n="verArtes">Ver artes digitais &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <section class="artes" id="artes-digitais" hidden>
+    <div class="sub">
+      <a href="#artes-digitais" aria-current="page" data-i18n="artes">Artes digitais</a>
+      <a href="#concept-art">Concept Art</a>
+      <span title="Em breve" data-i18n-title="emBreve">UI &amp; UX</span>
+      <span title="Em breve" data-i18n-title="emBreve">Sites</span>
+    </div>
+    <header class="abertura">
+      <p class="credito" data-i18n="credito">Dia a dia</p>
+      <h1 data-i18n="artes">Artes digitais</h1>
+      <p class="abertura-desc" data-i18n="artesDesc">Desenhos do meu dia a dia como artista independente, feitos no ibis Paint.</p>
+    </header>
+    <p class="dica" data-i18n="dica">Clique em uma arte para ver os detalhes</p>
+
+    <article class="prancha">
+      <div class="cab"><p class="credito">01 / 03</p><h2 data-i18n="t_beatrixa">Beatrixa</h2></div>
+      <button class="obra" type="button" aria-haspopup="dialog" data-id="beatrixa" data-img="img/beatrixa.webp" data-h="1232" data-tempo="1 h 29 min">
+        <img src="img/beatrixa.webp" width="1800" height="1232" alt="Beatrixa, de cabelo loiro e orelhas pontudas, segurando um leque diante de um fundo laranja" data-i18n-alt="a_beatrixa" loading="lazy">
+      </button>
+      <div class="detalhes" aria-hidden="true">
+        <img src="img/d-beatrixa-1.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-beatrixa-2.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-beatrixa-3.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-beatrixa-4.webp" width="400" height="400" alt="" loading="lazy">
+      </div>
+    </article>
+
+    <article class="prancha">
+      <div class="cab"><p class="credito">02 / 03</p><h2 data-i18n="t_silencio">3 anos de silêncio</h2></div>
+      <button class="obra" type="button" aria-haspopup="dialog" data-id="silencio" data-img="img/silencio.webp" data-h="1314" data-tempo="5 h 42 min">
+        <img src="img/silencio.webp" width="1800" height="1314" alt="Menina de vestido branco de mãos dadas com uma grande criatura escura de olhos vermelhos" data-i18n-alt="a_silencio" loading="lazy">
+      </button>
+      <div class="detalhes" aria-hidden="true">
+        <img src="img/d-silencio-1.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-silencio-2.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-silencio-3.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-silencio-4.webp" width="400" height="400" alt="" loading="lazy">
+      </div>
+    </article>
+
+    <article class="prancha">
+      <div class="cab"><p class="credito">03 / 03</p><h2 data-i18n="t_oil">Oil abomination</h2></div>
+      <button class="obra" type="button" aria-haspopup="dialog" data-id="oil" data-img="img/oil.webp" data-h="1282" data-tempo="1 h 25 min">
+        <img src="img/oil.webp" width="1800" height="1282" alt="Criatura escura gigante, com olhos vermelhos e muitos dentes, diante de uma pequena figura de cabelo rosa" data-i18n-alt="a_oil" loading="lazy">
+      </button>
+      <div class="detalhes" aria-hidden="true">
+        <img src="img/d-oil-1.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-oil-2.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-oil-3.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-oil-4.webp" width="400" height="400" alt="" loading="lazy">
+      </div>
+    </article>
+
+    <aside class="ferramenta">
+      <h2>ibis Paint</h2>
+      <p data-i18n="ibis">É a ferramenta que uso nestas artes. O ibis Paint X é um app de desenho da ibis inc., gratuito com compras opcionais, com milhares de pincéis, camadas com modos de mesclagem, estabilizador de traço e gravação do processo em timelapse.</p>
+    </aside>
+  </section>
+
+  <section class="artes" id="concept-art" hidden>
+    <div class="sub">
+      <a href="#artes-digitais" data-i18n="artes">Artes digitais</a>
+      <a href="#concept-art" aria-current="page">Concept Art</a>
+      <span title="Em breve" data-i18n-title="emBreve">UI &amp; UX</span>
+      <span title="Em breve" data-i18n-title="emBreve">Sites</span>
+    </div>
+    <header class="abertura">
+      <p class="credito" data-i18n="ccCredito">Personagens</p>
+      <h1>Concept Art</h1>
+      <p class="abertura-desc" data-i18n="ccDesc">Design de personagens para projetos de jogos.</p>
+    </header>
+    <p class="dica" data-i18n="dica">Clique em uma arte para ver os detalhes</p>
+
+    <article class="prancha">
+      <div class="cab"><p class="credito">01 / 03</p><h2 data-i18n="t_fuwatti">Fuwatti</h2></div>
+      <button class="obra" type="button" aria-haspopup="dialog" data-id="fuwatti" data-img="img/fuwatti.webp" data-h="1200">
+        <img src="img/fuwatti.webp" width="759" height="506" alt="Fuwatti, criatura roxa de olhos negros e boca cheia de dentes afiados" data-i18n-alt="a_fuwatti" loading="lazy">
+      </button>
+      <div class="detalhes" aria-hidden="true">
+        <img src="img/d-fuwatti-1.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-fuwatti-2.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-fuwatti-3.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-fuwatti-4.webp" width="400" height="400" alt="" loading="lazy">
+      </div>
+    </article>
+
+    <article class="prancha">
+      <div class="cab"><p class="credito">02 / 03</p><h2 data-i18n="t_jeff">Jeff the Killer</h2></div>
+      <button class="obra" type="button" aria-haspopup="dialog" data-id="jeff" data-img="img/jeff.webp" data-h="1198">
+        <img src="img/jeff.webp" width="1800" height="1198" alt="Jeff the Killer com roupa manchada de sangue, olhos arregalados e muitos dentes, ao lado do logo Transcend Styx" data-i18n-alt="a_jeff" loading="lazy">
+      </button>
+      <div class="detalhes" aria-hidden="true">
+        <img src="img/d-jeff-1.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-jeff-2.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-jeff-3.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-jeff-4.webp" width="400" height="400" alt="" loading="lazy">
+      </div>
+    </article>
+
+    <article class="prancha">
+      <div class="cab"><p class="credito">03 / 03</p><h2 data-i18n="t_cyber">Cyber Red</h2></div>
+      <button class="obra" type="button" aria-haspopup="dialog" data-id="cyber" data-img="img/cyber.webp" data-h="1198">
+        <img src="img/cyber.webp" width="1800" height="1198" alt="Cyber Red, criatura segmentada com chifres e cauda curvada, com um close da cabeça de frente" data-i18n-alt="a_cyber" loading="lazy">
+      </button>
+      <div class="detalhes" aria-hidden="true">
+        <img src="img/d-cyber-1.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-cyber-2.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-cyber-3.webp" width="400" height="400" alt="" loading="lazy">
+        <img src="img/d-cyber-4.webp" width="400" height="400" alt="" loading="lazy">
+      </div>
+    </article>
+  </section>
+</div>
+
+<dialog class="ficha" id="ficha" aria-labelledby="ficha-titulo">
+  <div class="ficha-caixa" tabindex="-1" autofocus>
+    <button class="fechar" type="button" aria-label="Fechar" data-i18n-aria="fechar">&times;</button>
+    <div class="ficha-texto">
+      <h2 id="ficha-titulo"></h2>
+      <p id="ficha-desc"></p>
+      <dl>
+        <div><dt data-i18n="ferramenta">Ferramenta</dt><dd>ibis Paint</dd></div>
+        <div><dt data-i18n="tempo">Tempo</dt><dd id="ficha-tempo"></dd></div>
+      </dl>
+    </div>
+    <div class="ficha-arte"><img id="ficha-img" alt=""></div>
+  </div>
+</dialog>
+
+<button class="som" id="som" type="button" aria-pressed="false">
+  <i aria-hidden="true"><b></b><b></b><b></b></i><span data-i18n="ligar">Ligar música</span>
+</button>
+
+<script>
+/* Troca de página pelo menu */
+(function(){
+  var paginas=['inicio','artes-digitais','concept-art'];
+  function mostrar(){
+    var alvo=location.hash.slice(1); if(paginas.indexOf(alvo)<0) alvo='inicio';
+    paginas.forEach(function(id){document.getElementById(id).hidden=id!==alvo});
+    var noMenu=alvo==='inicio'?'inicio':'artes-digitais';  /* as demais páginas ficam sob "Portfólio" */
+    document.querySelectorAll('.menu a').forEach(function(a){
+      if(a.dataset.pagina===noMenu) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',mostrar); mostrar();
+})();
+</script>
+
+<script>
+/* Idiomas: PT (padrão) e EN. No site publicado, ?lang=en abre direto em inglês */
+(function(){
+  var TXT={
+ "pt": {
+  "pagina": "Portfólio Mel Monastier",
+  "inicio": "Início",
+  "sobre": "Sobre",
+  "portfolio": "Portfólio",
+  "emBreve": "Em breve",
+  "marca": "Marca de bolhas",
+  "idioma": "Idioma",
+  "ola": "Olá, sou",
+  "cargo": "Artista digital, UI Designer e Character Designer em São Paulo",
+  "bio": "Crio personagens, skins, acessórios e interfaces para jogos, como no Crimson Catastrophe, um terror assimétrico do Roblox. Estudo Artes Visuais na Belas Artes, tenho formação em Design Gráfico pela FIAP e sou apaixonada por arte, design e aprendizado contínuo. Inglês fluente e disponível para trabalho remoto.",
+  "falar": "Falar comigo",
+  "verArtes": "Ver artes digitais →",
+  "retrato": "Retrato de Mel Monastier em preto e branco",
+  "artes": "Artes digitais",
+  "ccCredito": "Personagens",
+  "ccDesc": "Design de personagens para projetos de jogos.",
+  "t_fuwatti": "Fuwatti",
+  "d_fuwatti": "Concept design de um personagem para o Crimson Catastrophe, jogo assimétrico do Roblox. Ele foi projetado para integrar o elenco de criaturas jogáveis, com foco em identidade visual marcante, silhueta e adequação à proposta do jogo.",
+  "a_fuwatti": "Fuwatti, criatura roxa de olhos negros e boca cheia de dentes afiados",
+  "t_jeff": "Jeff the Killer",
+  "d_jeff": "Concept art de Jeff the Killer para Transcend Styx.",
+  "a_jeff": "Jeff the Killer com roupa manchada de sangue, olhos arregalados e muitos dentes, ao lado do logo Transcend Styx",
+  "t_cyber": "Cyber Red",
+  "d_cyber": "Concept art de Cyber Red para Transcend Styx.",
+  "a_cyber": "Cyber Red, criatura segmentada com chifres e cauda curvada, com um close da cabeça de frente",
+  "credito": "Dia a dia",
+  "artesDesc": "Desenhos do meu dia a dia como artista independente, feitos no ibis Paint.",
+  "dica": "Clique em uma arte para ver os detalhes",
+  "ibis": "É a ferramenta que uso nestas artes. O ibis Paint X é um app de desenho da ibis inc., gratuito com compras opcionais, com milhares de pincéis, camadas com modos de mesclagem, estabilizador de traço e gravação do processo em timelapse.",
+  "ferramenta": "Ferramenta",
+  "tempo": "Tempo",
+  "fechar": "Fechar",
+  "ligar": "Ligar música",
+  "pausar": "Pausar música",
+  "semAudio": "Sem áudio aqui",
+  "t_beatrixa": "Beatrixa",
+  "d_beatrixa": "A personagem Beatrixa segurando um leque, em um fundo amarelo alaranjado.",
+  "a_beatrixa": "Beatrixa, de cabelo loiro e orelhas pontudas, segurando um leque diante de um fundo laranja",
+  "t_silencio": "3 anos de silêncio",
+  "d_silencio": "Arte usada em um projeto na minha universidade de Artes Visuais.",
+  "a_silencio": "Menina de vestido branco de mãos dadas com uma grande criatura escura de olhos vermelhos",
+  "t_oil": "Oil abomination",
+  "d_oil": "Baseada em um projeto pessoal meu de 2022: refiz o design dos personagens antigos com as minhas habilidades de hoje.",
+  "a_oil": "Criatura escura gigante, com olhos vermelhos e muitos dentes, diante de uma pequena figura de cabelo rosa"
+ },
+ "en": {
+  "pagina": "Mel Monastier Portfolio",
+  "inicio": "Home",
+  "sobre": "About",
+  "portfolio": "Portfolio",
+  "emBreve": "Coming soon",
+  "marca": "Bubble logo",
+  "idioma": "Language",
+  "ola": "Hi, I'm",
+  "cargo": "Digital artist, UI Designer and Character Designer based in São Paulo",
+  "bio": "I create characters, skins, accessories and game interfaces, including for Crimson Catastrophe, an asymmetrical horror game on Roblox. I study Visual Arts at Belas Artes, I trained in Graphic Design at FIAP, and I'm passionate about art, design and continuous learning. Fluent in English and available for remote work.",
+  "falar": "Get in touch",
+  "verArtes": "See digital art →",
+  "retrato": "Black and white portrait of Mel Monastier",
+  "artes": "Digital art",
+  "ccCredito": "Characters",
+  "ccDesc": "Character design for game projects.",
+  "t_fuwatti": "Fuwatti",
+  "d_fuwatti": "Character concept design for Crimson Catastrophe, an asymmetrical game on Roblox. It was designed to join the cast of playable creatures, focusing on a strong visual identity, silhouette and fit with the game's concept.",
+  "a_fuwatti": "Fuwatti, a purple creature with black eyes and a mouth full of sharp teeth",
+  "t_jeff": "Jeff the Killer",
+  "d_jeff": "Concept art of Jeff the Killer for Transcend Styx.",
+  "a_jeff": "Jeff the Killer in blood-stained clothes, with wide eyes and many teeth, next to the Transcend Styx logo",
+  "t_cyber": "Cyber Red",
+  "d_cyber": "Concept art of Cyber Red for Transcend Styx.",
+  "a_cyber": "Cyber Red, a segmented creature with horns and a curled tail, with a close-up of its head from the front",
+  "credito": "Everyday work",
+  "artesDesc": "Everyday drawings from my life as an independent artist, made in ibis Paint.",
+  "dica": "Click an artwork to see the details",
+  "ibis": "It's the tool I use for these pieces. ibis Paint X is a drawing app by ibis inc., free with optional purchases, with thousands of brushes, layers with blend modes, a stroke stabilizer and time-lapse recording of the process.",
+  "ferramenta": "Tool",
+  "tempo": "Time",
+  "fechar": "Close",
+  "ligar": "Play music",
+  "pausar": "Pause music",
+  "semAudio": "No audio here",
+  "t_beatrixa": "Beatrixa",
+  "d_beatrixa": "The character Beatrixa holding a fan against an orange-yellow background.",
+  "a_beatrixa": "Beatrixa, with blonde hair and pointed ears, holding a fan against an orange background",
+  "t_silencio": "3 years of silence",
+  "d_silencio": "Artwork used in a project at my Visual Arts university.",
+  "a_silencio": "A girl in a white dress holding hands with a large dark creature with red eyes",
+  "t_oil": "Oil abomination",
+  "d_oil": "Based on a personal project of mine from 2022: I redesigned the old characters with the skills I have today.",
+  "a_oil": "A giant dark creature with red eyes and many teeth facing a small figure with pink hair"
+ }
+};
+  var atual='pt';
+  window.T=function(chave){return TXT[atual][chave]};
+  function aplicar(lingua){
+    atual=TXT.hasOwnProperty(lingua)?lingua:'pt';
+    document.documentElement.lang=atual==='en'?'en':'pt-BR';
+    document.title=T('pagina');
+    document.querySelectorAll('[data-i18n]').forEach(function(e){e.textContent=T(e.dataset.i18n)});
+    [['data-i18n-alt','alt'],['data-i18n-title','title'],['data-i18n-aria','aria-label']].forEach(function(par){
+      document.querySelectorAll('['+par[0]+']').forEach(function(e){e.setAttribute(par[1],T(e.getAttribute(par[0])))});
+    });
+    document.querySelectorAll('.idiomas button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===atual)});
+  }
+  document.querySelectorAll('.idiomas button').forEach(function(b){
+    b.addEventListener('click',function(){
+      aplicar(b.dataset.lang);
+      try{localStorage.setItem('idioma',atual)}catch(e){}
+    });
+  });
+  var pedido=new URLSearchParams(location.search).get('lang'), salvo=null;
+  try{salvo=localStorage.getItem('idioma')}catch(e){}
+  aplicar(pedido||salvo||'pt');
+})();
+</script>
+
+<script>
+/* Ficha da arte: abre ao clicar; fecha no X, no Esc ou clicando fora */
+(function(){
+  var ficha=document.getElementById('ficha'), img=document.getElementById('ficha-img');
+  document.querySelectorAll('.obra').forEach(function(obra){
+    obra.addEventListener('click',function(){
+      var d=obra.dataset;
+      document.getElementById('ficha-titulo').textContent=T('t_'+d.id);
+      document.getElementById('ficha-desc').textContent=T('d_'+d.id);
+      document.getElementById('ficha-tempo').textContent=d.tempo||'';
+      ficha.querySelector('dl').hidden=!d.tempo;  /* concept arts ainda sem ferramenta e tempo */
+      img.width=1800; img.height=d.h; img.alt=T('a_'+d.id); img.src=d.img;
+      ficha.showModal(); ficha.scrollTop=0;
+    });
+  });
+  ficha.querySelector('.fechar').addEventListener('click',function(){ficha.close()});
+  ficha.addEventListener('click',function(e){if(e.target===ficha) ficha.close()});
+  window.addEventListener('hashchange',function(){if(ficha.open) ficha.close()});
+})();
+</script>
+
+<script>
+/* Trilha original, gerada no navegador: lo-fi lento com "bolhas" */
+(function(){
+  var PASSO=60/72/2;  /* colcheia a 72 bpm */
+  var ACORDES=[[53,57,60,64],[52,55,59,62],[50,53,57,64],[48,52,55,59]];  /* Fá7M, Mi m7, Ré m9, Dó7M */
+  var MELODIA=[76,0,0,72,0,69,0,0, 0,74,0,71,0,0,67,0, 77,0,76,0,0,72,0,69, 0,0,71,0,72,0,0,0];
+  function hz(n){return 440*Math.pow(2,(n-69)/12)}
+
+  function montar(ctx){
+    var saida=ctx.createGain(); saida.gain.value=0;
+    var comp=ctx.createDynamicsCompressor(); saida.connect(comp); comp.connect(ctx.destination);
+    var eco=ctx.createDelay(1); eco.delayTime.value=PASSO*1.5;
+    var volta=ctx.createGain(); volta.gain.value=.33;
+    var abafa=ctx.createBiquadFilter(); abafa.type='lowpass'; abafa.frequency.value=1800;
+    eco.connect(abafa); abafa.connect(volta); volta.connect(eco); abafa.connect(saida);
+    var ruido=ctx.createBuffer(1,ctx.sampleRate*.2,ctx.sampleRate), d=ruido.getChannelData(0);
+    for(var i=0;i<d.length;i++) d[i]=Math.random()*2-1;
+
+    function nota(tipo,freq,t,ataque,dur,vol,comEco,fim){
+      var o=ctx.createOscillator(), g=ctx.createGain();
+      o.type=tipo; o.frequency.setValueAtTime(freq,t);
+      if(fim) o.frequency.exponentialRampToValueAtTime(fim,t+dur*.8);
+      g.gain.setValueAtTime(.0001,t);
+      g.gain.exponentialRampToValueAtTime(vol,t+ataque);
+      g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+      o.connect(g); g.connect(saida); if(comEco) g.connect(eco);
+      o.start(t); o.stop(t+dur+.05);
+    }
+    function chiado(t,freq,vol,dur){
+      var s=ctx.createBufferSource(), f=ctx.createBiquadFilter(), g=ctx.createGain();
+      s.buffer=ruido; f.type='bandpass'; f.frequency.value=freq; f.Q.value=.8;
+      g.gain.setValueAtTime(vol,t); g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+      s.connect(f); f.connect(g); g.connect(saida); s.start(t); s.stop(t+dur);
+    }
+    function tocar(passo,t){
+      var compasso=Math.floor(passo/8)%4, p=passo%8, ac=ACORDES[compasso];
+      if(p===0){
+        ac.forEach(function(n,i){
+          nota('triangle',hz(n),t+i*.03,.5,PASSO*8.4,.055);
+          nota('sine',hz(n)*1.004,t+i*.03,.7,PASSO*8.4,.035);
+        });
+      }
+      if(p===0||p===5) nota('sine',hz(ac[0]-12),t,.02,PASSO*2.4,.2);
+      if(p===0||p===4) nota('sine',120,t,.005,.28,.28,false,42);   /* bumbo macio */
+      if(p===2||p===6) chiado(t,1900,.09,.14);
+      if(p%2===1) chiado(t+PASSO*.12,7000,.025,.05);
+      var m=MELODIA[passo%32];
+      if(m){ nota('sine',hz(m),t,.012,PASSO*2.6,.085,true); nota('sine',hz(m)*2,t,.012,PASSO,.018); }
+      if(Math.random()<.14) { var f=320+Math.random()*420; nota('sine',f,t+Math.random()*PASSO,.01,.13,.035,true,f*2.3); }
+    }
+    return {saida:saida,tocar:tocar};
+  }
+  window.trilha={montar:montar,PASSO:PASSO};
+
+  var botao=document.getElementById('som'), rotulo=botao.querySelector('span');
+  var ctx=null, t=null, relogio=null, passo=0, proximo=0, ligado=false, pausa=null;
+  function agendar(){
+    while(proximo<ctx.currentTime+.25){ t.tocar(passo,proximo); proximo+=PASSO; passo++; }
+  }
+  function ligar(){
+    var AC=window.AudioContext||window.webkitAudioContext; if(!AC){rotulo.dataset.i18n='semAudio'; rotulo.textContent=T('semAudio');return}
+    if(!ctx){ctx=new AC(); t=montar(ctx)}
+    clearTimeout(pausa); ctx.resume(); proximo=Math.max(proximo,ctx.currentTime+.08);
+    clearInterval(relogio); relogio=setInterval(agendar,60); agendar();
+    t.saida.gain.cancelScheduledValues(ctx.currentTime);
+    t.saida.gain.setTargetAtTime(.8,ctx.currentTime,.4);
+  }
+  function desligar(){
+    clearInterval(relogio);
+    t.saida.gain.cancelScheduledValues(ctx.currentTime);
+    t.saida.gain.setTargetAtTime(0,ctx.currentTime,.12);
+    pausa=setTimeout(function(){ctx.suspend()},600);
+  }
+  botao.addEventListener('click',function(){
+    ligado=!ligado; botao.setAttribute('aria-pressed',ligado);
+    rotulo.dataset.i18n=ligado?'pausar':'ligar'; rotulo.textContent=T(rotulo.dataset.i18n);
+    if(ligado) ligar(); else desligar();
+  });
+  document.addEventListener('visibilitychange',function(){
+    if(!ligado||!ctx) return; if(document.hidden) desligar(); else ligar();
+  });
+})();
+</script>
+
+<script>
+/* Fundo: bolhas laranja subindo como gás */
+(function(){
+  var c=document.getElementById('gas'), x=c.getContext('2d'), w=0, h=0, bolhas=[], antes=0;
+  var parado=window.matchMedia('(prefers-reduced-motion: reduce)');
+  function nova(emBaixo){
+    var r=3+Math.pow(Math.random(),2.2)*26;
+    return {r:r, x:Math.random()*w, y:emBaixo?h+r+Math.random()*60:Math.random()*h,
+      v:18+r*1.6+Math.random()*22, balanco:6+Math.random()*18,
+      fase:Math.random()*6.28, ritmo:.5+Math.random()*1.1, a:.35+Math.random()*.5};
+  }
+  function ajustar(){
+    var d=Math.min(window.devicePixelRatio||1,2);
+    w=c.clientWidth; h=c.clientHeight; c.width=w*d; c.height=h*d; x.setTransform(d,0,0,d,0,0);
+    var n=Math.max(35,Math.min(110,Math.round(w*h/11000)));
+    bolhas=[]; for(var i=0;i<n;i++) bolhas.push(nova(false));
+    desenhar();
+  }
+  function desenhar(){
+    x.clearRect(0,0,w,h);
+    bolhas.forEach(function(b){
+      var px=b.x+Math.sin(b.fase)*b.balanco;
+      var some=Math.max(0,Math.min(1,b.y/(h*.45)));  /* evapora perto do topo */
+      var g=x.createRadialGradient(px-b.r*.3,b.y-b.r*.3,b.r*.1,px,b.y,b.r);
+      g.addColorStop(0,'rgba(255,170,80,.30)');
+      g.addColorStop(.65,'rgba(255,110,0,.40)');
+      g.addColorStop(1,'rgba(255,94,0,.95)');
+      x.globalAlpha=b.a*some; x.fillStyle=g;
+      x.beginPath(); x.arc(px,b.y,b.r,0,6.2832); x.fill();
+    });
+    x.globalAlpha=1;
+  }
+  function passo(t){
+    var dt=Math.min((t-antes)/1000||0,.05); antes=t;
+    if(!parado.matches){
+      for(var i=0;i<bolhas.length;i++){
+        var b=bolhas[i]; b.y-=b.v*dt; b.fase+=b.ritmo*dt;
+        if(b.y<-b.r) bolhas[i]=nova(true);
+      }
+      desenhar();
+    }
+    requestAnimationFrame(passo);
+  }
+  window.addEventListener('resize',ajustar);
+  ajustar(); requestAnimationFrame(passo);
+})();
+</script>
+
+</body>
+</html>
