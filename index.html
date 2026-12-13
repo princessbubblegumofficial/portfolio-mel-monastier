@@ -77,6 +77,30 @@ h1 em{display:block;font-weight:500;font-size:.46em;line-height:1.5;color:var(--
 .ferramenta h2{margin:0;font:700 clamp(36px,4.4vw,56px)/1 var(--titulo);color:var(--sobre-laranja)}
 .ferramenta p{margin:0;max-width:62ch}
 
+/* UI & UX: grade de botões */
+.icones{list-style:none;margin:16px 0 0;padding:56px 0 0;border-top:1px solid var(--linha);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:48px 24px}
+.icones li{display:flex;flex-direction:column;align-items:center;gap:14px}
+.icones img{display:block;width:100%;max-width:160px;height:auto;aspect-ratio:1}
+.icones p{margin:0;font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.3em;color:var(--laranja)}
+
+/* Sites: um projeto por bloco, com botão para abrir o site */
+.site{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:16px;padding-top:56px;border-top:1px solid var(--linha);text-align:center}
+.site .credito{color:var(--laranja)}
+.site h2{margin:0;font:700 clamp(28px,3.1vw,40px)/1.1 var(--titulo);text-transform:uppercase;text-wrap:balance;overflow-wrap:break-word}
+.site-desc{margin:0;max-width:46ch;line-height:1.5;font-weight:400;color:var(--muted)}
+.site .botao{margin-top:10px}
+
+/* Sobre: linhas com rótulo laranja à esquerda e conteúdo à direita */
+.dados{margin-top:16px;border-top:1px solid var(--linha);text-align:left}
+.linha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:16px 40px;padding-block:36px;border-bottom:1px solid var(--linha)}
+.linha h2{margin:0;font:700 12px/1.8 var(--texto);letter-spacing:.3em;text-transform:uppercase;color:var(--laranja)}
+.linha p{margin:0}
+.linha ul{list-style:none;margin:0;padding:0;display:grid;gap:26px}
+.linha b{display:block;font:700 22px/1.25 var(--titulo)}
+.linha small{display:block;margin-top:2px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--laranja)}
+.linha li p{margin-top:6px;max-width:62ch;color:var(--muted)}
+.fim{display:flex;justify-content:center;padding-top:48px}
+
 /* Ficha da arte (pop-up) */
 body:has(.ficha[open]){overflow:hidden}
 .ficha{width:min(1160px,calc(100vw - 28px));max-width:none;max-height:calc(100% - 28px);padding:0;overflow:auto;
@@ -123,6 +147,8 @@ body:has(.ficha[open]){overflow:hidden}
   .cab .credito{justify-content:center}
   .cab .credito::before{display:block}
   .detalhes{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .icones{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px;padding-top:40px}
+  .linha{grid-template-columns:minmax(0,1fr);padding-block:28px}
   .direita{gap:12px}
   .ferramenta{grid-template-columns:minmax(0,1fr);padding:30px 22px}
   .ficha-caixa{grid-template-columns:minmax(0,1fr)}
@@ -157,7 +183,7 @@ body:has(.ficha[open]){overflow:hidden}
   <header class="topo">
     <nav class="menu" aria-label="Menu">
       <a href="#inicio" data-pagina="inicio" aria-current="page" data-i18n="inicio">Início</a>
-      <span title="Em breve" data-i18n="sobre" data-i18n-title="emBreve">Sobre</span>
+      <a href="#sobre" data-pagina="sobre" data-i18n="sobre">Sobre</a>
       <a href="#artes-digitais" data-pagina="artes-digitais" data-i18n="portfolio">Portfólio</a>
     </nav>
     <svg class="marca" viewBox="0 0 48 48" role="img" aria-label="Marca de bolhas" data-i18n-aria="marca">
@@ -191,8 +217,8 @@ body:has(.ficha[open]){overflow:hidden}
     <div class="sub">
       <a href="#artes-digitais" aria-current="page" data-i18n="artes">Artes digitais</a>
       <a href="#concept-art">Concept Art</a>
-      <span title="Em breve" data-i18n-title="emBreve">UI &amp; UX</span>
-      <span title="Em breve" data-i18n-title="emBreve">Sites</span>
+      <a href="#ui-ux">UI &amp; UX</a>
+      <a href="#sites">Sites</a>
     </div>
     <header class="abertura">
       <p class="credito" data-i18n="credito">Dia a dia</p>
@@ -250,8 +276,8 @@ body:has(.ficha[open]){overflow:hidden}
     <div class="sub">
       <a href="#artes-digitais" data-i18n="artes">Artes digitais</a>
       <a href="#concept-art" aria-current="page">Concept Art</a>
-      <span title="Em breve" data-i18n-title="emBreve">UI &amp; UX</span>
-      <span title="Em breve" data-i18n-title="emBreve">Sites</span>
+      <a href="#ui-ux">UI &amp; UX</a>
+      <a href="#sites">Sites</a>
     </div>
     <header class="abertura">
       <p class="credito" data-i18n="ccCredito">Personagens</p>
@@ -299,6 +325,79 @@ body:has(.ficha[open]){overflow:hidden}
       </div>
     </article>
   </section>
+  <section class="artes" id="ui-ux" hidden>
+    <div class="sub">
+      <a href="#artes-digitais" data-i18n="artes">Artes digitais</a>
+      <a href="#concept-art">Concept Art</a>
+      <a href="#ui-ux" aria-current="page">UI &amp; UX</a>
+      <a href="#sites">Sites</a>
+    </div>
+    <header class="abertura">
+      <p class="credito" data-i18n="uiCredito">Interfaces</p>
+      <h1>UI &amp; UX</h1>
+      <p class="abertura-desc" data-i18n="uiDesc">Botões e ícones de interface que eu criei.</p>
+    </header>
+    <ul class="icones">
+      <li><img src="img/ui-01.webp" width="150" height="150" alt="Botão cinza com um losango azul alongado na vertical" data-i18n-alt="i1" loading="lazy"><p>01</p></li>
+      <li><img src="img/ui-02.webp" width="150" height="150" alt="Botão cinza com duas linhas curvas, uma verde e outra azul-turquesa, que esmaecem para o cinza" data-i18n-alt="i2" loading="lazy"><p>02</p></li>
+      <li><img src="img/ui-03.webp" width="150" height="150" alt="Botão cinza com três barras verticais com relevo" data-i18n-alt="i3" loading="lazy"><p>03</p></li>
+      <li><img src="img/ui-04.webp" width="150" height="150" alt="Botão cinza com um cubo de contorno verde com uma face cinza escura" data-i18n-alt="i4" loading="lazy"><p>04</p></li>
+      <li><img src="img/ui-05.webp" width="150" height="150" alt="Botão cinza com um cubo aberto de contorno amarelo com uma face cinza escura" data-i18n-alt="i5" loading="lazy"><p>05</p></li>
+      <li><img src="img/ui-06.webp" width="150" height="150" alt="Botão cinza com uma seta para cima e uma seta em V para baixo, em rosa e roxo, com um quadradinho no meio" data-i18n-alt="i6" loading="lazy"><p>06</p></li>
+      <li><img src="img/ui-07.webp" width="150" height="150" alt="Botão cinza com uma escada de retângulos com contorno verde" data-i18n-alt="i7" loading="lazy"><p>07</p></li>
+      <li><img src="img/ui-08.webp" width="150" height="150" alt="Botão cinza com uma espiral dupla em tons de roxo e azul" data-i18n-alt="i8" loading="lazy"><p>08</p></li>
+      <li><img src="img/ui-09.webp" width="150" height="150" alt="Botão cinza com uma espiral rosa em degradê" data-i18n-alt="i9" loading="lazy"><p>09</p></li>
+      <li><img src="img/ui-10.webp" width="150" height="150" alt="Botão cinza com dois círculos concêntricos cinza" data-i18n-alt="i10" loading="lazy"><p>10</p></li>
+    </ul>
+  </section>
+  <section class="artes" id="sites" hidden>
+    <div class="sub">
+      <a href="#artes-digitais" data-i18n="artes">Artes digitais</a>
+      <a href="#concept-art">Concept Art</a>
+      <a href="#ui-ux">UI &amp; UX</a>
+      <a href="#sites" aria-current="page">Sites</a>
+    </div>
+    <header class="abertura">
+      <p class="credito" data-i18n="sitesCredito">Programação</p>
+      <h1>Sites</h1>
+      <p class="abertura-desc" data-i18n="sitesDesc">Sites que eu programei.</p>
+    </header>
+    <article class="site">
+      <p class="credito">01 / 01</p>
+      <h2>Hyperverse Cosmology</h2>
+      <p class="site-desc" data-i18n="hyperDesc">Uma wiki que eu programei usando HTML, JS e CSS.</p>
+      <a class="botao" href="https://hyperverse-cosmology.vercel.app/" target="_blank" rel="noopener" data-i18n="visitar">Visitar o site ↗</a>
+    </article>
+  </section>
+  <section class="artes" id="sobre" hidden>
+    <header class="abertura">
+      <p class="credito" data-i18n="sobreCredito">Quem sou eu</p>
+      <h1 data-i18n="sobre">Sobre</h1>
+      <p class="abertura-desc" data-i18n="sobreDesc">Designer de UI, concept artist e community manager em São Paulo.</p>
+    </header>
+    <div class="dados">
+      <div class="linha"><h2 data-i18n="rQuem">Quem sou</h2><p data-i18n="sobreBio">Sou UI Designer, Character Designer e artista digital independente, e estudo Artes Visuais na Belas Artes. Tenho formação em Design Gráfico pela FIAP e experiência em jogos independentes: personagens, skins, acessórios e UI/HUD. Também cuido de comunidade, liderando uma equipe de 20+ pessoas. Sou apaixonada por arte, design e aprendizado contínuo. Inglês fluente e disponível para trabalho remoto em estúdios e empresas internacionais.</p></div>
+      <div class="linha"><h2 data-i18n="rExp">Experiência</h2><ul>
+        <li><b data-i18n="e1t">UI / Concept Designer, Crimson Catastrophe</b><small data-i18n="e1p">Out 2024 – Atual</small><p data-i18n="e1d">4 personagens, 8 skins, 2 acessórios e interfaces UI/HUD para um jogo de terror assimétrico do Roblox. A personagem Yoshie Kimura foi aprovada por 96,4% de 120 votos da comunidade.</p></li>
+        <li><b data-i18n="e2t">Community Manager, GrimWorks</b><small data-i18n="e2p">Out 2025 – Atual</small><p data-i18n="e2d">Liderei uma equipe de 20+ pessoas e fechei 3 parcerias com YouTubers e criadores de conteúdo, com mais de 5 mil inscritos somados.</p></li>
+      </ul></div>
+      <div class="linha"><h2 data-i18n="rForm">Formação</h2><ul>
+        <li><b data-i18n="f1t">Artes Visuais, Belas Artes</b><small data-i18n="f1p">2026 – Cursando</small></li>
+        <li><b data-i18n="f2t">Design Gráfico, FIAP</b><small>2023 – 2025</small></li>
+      </ul></div>
+      <div class="linha"><h2 data-i18n="rFerr">Ferramentas</h2><ul>
+        <li><p data-i18n="ferrDesign">Figma, Canva, ibis Paint X, Milanote e Adobe Photoshop.</p></li>
+        <li><p data-i18n="ferrIA">ChatGPT, Claude e Grok todos os dias, para pesquisa, ideias, redação e organização.</p></li>
+      </ul></div>
+      <div class="linha"><h2 data-i18n="rIdi">Idiomas</h2><p data-i18n="idiomasTxt">Português (nativo), inglês (fluente) e espanhol (básico).</p></div>
+      <div class="linha"><h2 data-i18n="rPrin">Princípios</h2><ul>
+        <li><b data-i18n="p1t">Comunicação clara e eficaz</b><p data-i18n="p1d">Comunicar bem alinha os objetivos, organiza as tarefas e evita erros durante o desenvolvimento.</p></li>
+        <li><b data-i18n="p2t">Atenção aos detalhes</b><p data-i18n="p2d">Analisar cada etapa com cuidado ajuda a achar inconsistências e ajustar o projeto antes da entrega.</p></li>
+        <li><b data-i18n="p3t">Evolução constante</b><p data-i18n="p3d">Busco aprimorar minhas habilidades, aprender técnicas novas e acompanhar o mercado para entregar soluções cada vez melhores.</p></li>
+      </ul></div>
+    </div>
+    <div class="fim"><a class="botao" href="https://www.linkedin.com/in/mel-lima-monastier-coelho-10b433363" target="_blank" rel="noopener" data-i18n="falar">Falar comigo</a></div>
+  </section>
 </div>
 
 <dialog class="ficha" id="ficha" aria-labelledby="ficha-titulo">
@@ -323,11 +422,11 @@ body:has(.ficha[open]){overflow:hidden}
 <script>
 /* Troca de página pelo menu */
 (function(){
-  var paginas=['inicio','artes-digitais','concept-art'];
+  var paginas=['inicio','artes-digitais','concept-art','ui-ux','sites','sobre'];
   function mostrar(){
     var alvo=location.hash.slice(1); if(paginas.indexOf(alvo)<0) alvo='inicio';
     paginas.forEach(function(id){document.getElementById(id).hidden=id!==alvo});
-    var noMenu=alvo==='inicio'?'inicio':'artes-digitais';  /* as demais páginas ficam sob "Portfólio" */
+    var noMenu=alvo==='inicio'||alvo==='sobre'?alvo:'artes-digitais';  /* as demais páginas ficam sob "Portfólio" */
     document.querySelectorAll('.menu a').forEach(function(a){
       if(a.dataset.pagina===noMenu) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
     });
@@ -356,6 +455,49 @@ body:has(.ficha[open]){overflow:hidden}
   "verArtes": "Ver artes digitais →",
   "retrato": "Retrato de Mel Monastier em preto e branco",
   "artes": "Artes digitais",
+  "uiCredito": "Interfaces",
+  "uiDesc": "Botões e ícones de interface que eu criei.",
+  "sitesCredito": "Programação",
+  "sitesDesc": "Sites que eu programei.",
+  "hyperDesc": "Uma wiki que eu programei usando HTML, JS e CSS.",
+  "visitar": "Visitar o site ↗",
+  "sobreCredito": "Quem sou eu",
+  "sobreDesc": "Designer de UI, concept artist e community manager em São Paulo.",
+  "rQuem": "Quem sou",
+  "sobreBio": "Sou UI Designer, Character Designer e artista digital independente, e estudo Artes Visuais na Belas Artes. Tenho formação em Design Gráfico pela FIAP e experiência em jogos independentes: personagens, skins, acessórios e UI/HUD. Também cuido de comunidade, liderando uma equipe de 20+ pessoas. Sou apaixonada por arte, design e aprendizado contínuo. Inglês fluente e disponível para trabalho remoto em estúdios e empresas internacionais.",
+  "rExp": "Experiência",
+  "e1t": "UI / Concept Designer, Crimson Catastrophe",
+  "e1p": "Out 2024 – Atual",
+  "e1d": "4 personagens, 8 skins, 2 acessórios e interfaces UI/HUD para um jogo de terror assimétrico do Roblox. A personagem Yoshie Kimura foi aprovada por 96,4% de 120 votos da comunidade.",
+  "e2t": "Community Manager, GrimWorks",
+  "e2p": "Out 2025 – Atual",
+  "e2d": "Liderei uma equipe de 20+ pessoas e fechei 3 parcerias com YouTubers e criadores de conteúdo, com mais de 5 mil inscritos somados.",
+  "rForm": "Formação",
+  "f1t": "Artes Visuais, Belas Artes",
+  "f1p": "2026 – Cursando",
+  "f2t": "Design Gráfico, FIAP",
+  "rFerr": "Ferramentas",
+  "ferrDesign": "Figma, Canva, ibis Paint X, Milanote e Adobe Photoshop.",
+  "ferrIA": "ChatGPT, Claude e Grok todos os dias, para pesquisa, ideias, redação e organização.",
+  "rIdi": "Idiomas",
+  "idiomasTxt": "Português (nativo), inglês (fluente) e espanhol (básico).",
+  "rPrin": "Princípios",
+  "p1t": "Comunicação clara e eficaz",
+  "p1d": "Comunicar bem alinha os objetivos, organiza as tarefas e evita erros durante o desenvolvimento.",
+  "p2t": "Atenção aos detalhes",
+  "p2d": "Analisar cada etapa com cuidado ajuda a achar inconsistências e ajustar o projeto antes da entrega.",
+  "p3t": "Evolução constante",
+  "p3d": "Busco aprimorar minhas habilidades, aprender técnicas novas e acompanhar o mercado para entregar soluções cada vez melhores.",
+  "i1": "Botão cinza com um losango azul alongado na vertical",
+  "i2": "Botão cinza com duas linhas curvas, uma verde e outra azul-turquesa, que esmaecem para o cinza",
+  "i3": "Botão cinza com três barras verticais com relevo",
+  "i4": "Botão cinza com um cubo de contorno verde com uma face cinza escura",
+  "i5": "Botão cinza com um cubo aberto de contorno amarelo com uma face cinza escura",
+  "i6": "Botão cinza com uma seta para cima e uma seta em V para baixo, em rosa e roxo, com um quadradinho no meio",
+  "i7": "Botão cinza com uma escada de retângulos com contorno verde",
+  "i8": "Botão cinza com uma espiral dupla em tons de roxo e azul",
+  "i9": "Botão cinza com uma espiral rosa em degradê",
+  "i10": "Botão cinza com dois círculos concêntricos cinza",
   "ccCredito": "Personagens",
   "ccDesc": "Design de personagens para projetos de jogos.",
   "t_fuwatti": "Fuwatti",
@@ -402,6 +544,49 @@ body:has(.ficha[open]){overflow:hidden}
   "verArtes": "See digital art →",
   "retrato": "Black and white portrait of Mel Monastier",
   "artes": "Digital art",
+  "uiCredito": "Interfaces",
+  "uiDesc": "Interface buttons and icons I designed.",
+  "sitesCredito": "Code",
+  "sitesDesc": "Websites I coded.",
+  "hyperDesc": "A wiki I coded using HTML, JS and CSS.",
+  "visitar": "Visit the site ↗",
+  "sobreCredito": "About me",
+  "sobreDesc": "UI designer, concept artist and community manager based in São Paulo.",
+  "rQuem": "Who I am",
+  "sobreBio": "I'm a UI Designer, Character Designer and independent digital artist, and I study Visual Arts at Belas Artes. I trained in Graphic Design at FIAP and have experience in indie games: characters, skins, accessories and UI/HUD. I also manage communities, leading a team of 20+ people. I'm passionate about art, design and continuous learning. Fluent in English and available for remote work with studios and companies abroad.",
+  "rExp": "Experience",
+  "e1t": "UI / Concept Designer, Crimson Catastrophe",
+  "e1p": "Oct 2024 – Present",
+  "e1d": "4 characters, 8 skins, 2 accessories and UI/HUD interfaces for an asymmetrical horror game on Roblox. The character Yoshie Kimura was approved by 96.4% of 120 community votes.",
+  "e2t": "Community Manager, GrimWorks",
+  "e2p": "Oct 2025 – Present",
+  "e2d": "I led a team of 20+ people and closed 3 partnerships with YouTubers and content creators, with over 5k combined subscribers.",
+  "rForm": "Education",
+  "f1t": "Visual Arts, Belas Artes",
+  "f1p": "2026 – In progress",
+  "f2t": "Graphic Design, FIAP",
+  "rFerr": "Tools",
+  "ferrDesign": "Figma, Canva, ibis Paint X, Milanote and Adobe Photoshop.",
+  "ferrIA": "ChatGPT, Claude and Grok every day, for research, ideas, writing and organization.",
+  "rIdi": "Languages",
+  "idiomasTxt": "Portuguese (native), English (fluent) and Spanish (basic).",
+  "rPrin": "Principles",
+  "p1t": "Clear and effective communication",
+  "p1d": "Good communication aligns goals, organizes tasks and prevents mistakes during development.",
+  "p2t": "Attention to detail",
+  "p2d": "Reviewing each stage carefully helps catch inconsistencies and fix the project before delivery.",
+  "p3t": "Constant growth",
+  "p3d": "I keep improving my skills, learning new techniques and following the market to deliver better solutions.",
+  "i1": "Gray button with a tall blue diamond",
+  "i2": "Gray button with two curved lines, one green and one teal, fading into the gray",
+  "i3": "Gray button with three vertical bars with a raised look",
+  "i4": "Gray button with a cube with a green outline and one dark gray face",
+  "i5": "Gray button with an open cube with a yellow outline and one dark gray face",
+  "i6": "Gray button with an up arrow and a downward V arrow in pink and purple, with a small square between them",
+  "i7": "Gray button with a staircase of rectangles with green outlines",
+  "i8": "Gray button with a double spiral in purple and blue tones",
+  "i9": "Gray button with a pink spiral with a gradient",
+  "i10": "Gray button with two concentric gray circles",
   "ccCredito": "Characters",
   "ccDesc": "Character design for game projects.",
   "t_fuwatti": "Fuwatti",
