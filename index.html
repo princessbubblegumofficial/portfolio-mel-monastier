@@ -25,7 +25,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--fg);outline-offset:
 .topo{display:grid;grid-template-columns:1fr auto 1fr;grid-template-areas:"menu marca social";align-items:center;gap:16px;padding-block:28px;border-bottom:1px solid var(--linha)}
 .menu,.social,.sub,.ir{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
 .menu{grid-area:menu;display:flex;flex-wrap:wrap;gap:8px 34px}
-.menu span{cursor:default;opacity:.7}
 .menu a{color:var(--fg);text-decoration:none;padding-bottom:3px;border-bottom:2px solid transparent}
 .menu a[aria-current]{border-bottom-color:var(--laranja)}
 .marca{grid-area:marca;width:46px;height:46px;fill:var(--laranja)}
@@ -54,7 +53,6 @@ h1 em{display:block;font-weight:500;font-size:.46em;line-height:1.5;color:var(--
 .sub{display:flex;flex-wrap:wrap;gap:8px 30px;margin-bottom:22px;color:var(--muted)}
 .sub a{color:inherit;text-decoration:none}
 .sub [aria-current]{color:var(--laranja)}
-.sub span{opacity:.55;cursor:default}
 .credito{display:flex;align-items:center;justify-content:center;gap:14px;margin:0;font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.3em;text-transform:uppercase}
 .credito::before,.credito::after{content:"";flex:0 0 44px;height:1px;background:currentColor;opacity:.7}
 .abertura{display:flex;flex-direction:column;align-items:center;text-align:center;padding:64px 0 40px}
@@ -82,6 +80,8 @@ h1 em{display:block;font-weight:500;font-size:.46em;line-height:1.5;color:var(--
 .icones li{display:flex;flex-direction:column;align-items:center;gap:14px}
 .icones img{display:block;width:100%;max-width:160px;height:auto;aspect-ratio:1}
 .icones p{margin:0;font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.3em;color:var(--laranja)}
+
+.icones+.dica{margin-top:72px}
 
 /* Sites: um projeto por bloco, com botão para abrir o site */
 .site{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:16px;padding-top:56px;border-top:1px solid var(--linha);text-align:center}
@@ -116,8 +116,9 @@ body:has(.ficha[open]){overflow:hidden}
 .ficha dl div{display:flex;justify-content:space-between;gap:14px;padding-block:9px;border-top:1px solid var(--linha)}
 .ficha dt{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;align-self:center;color:var(--laranja)}
 .ficha dd{margin:0}
-.ficha-arte{display:flex;align-items:center;justify-content:center;min-width:0}
+.ficha-arte{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-width:0}
 .ficha-arte img{display:block;width:100%;height:auto;max-height:calc(100vh - 34px);object-fit:contain}
+.ficha-arte .mais{max-height:none}
 .fechar{position:absolute;z-index:2;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);
   background:rgba(0,0,0,.75);color:var(--fg);font:400 26px/1 var(--texto);cursor:pointer}
 
@@ -349,6 +350,31 @@ body:has(.ficha[open]){overflow:hidden}
       <li><img src="img/ui-09.webp" width="150" height="150" alt="Botão cinza com uma espiral rosa em degradê" data-i18n-alt="i9" loading="lazy"><p>09</p></li>
       <li><img src="img/ui-10.webp" width="150" height="150" alt="Botão cinza com dois círculos concêntricos cinza" data-i18n-alt="i10" loading="lazy"><p>10</p></li>
     </ul>
+    <p class="dica" data-i18n="dicaTelas">Clique em uma tela para ampliar</p>
+      <article class="prancha">
+        <div class="cab"><p class="credito">01 / 04</p><h2 data-i18n="t_cadastro">Nino: cadastro</h2></div>
+        <button class="obra" type="button" aria-haspopup="dialog" data-id="cadastro" data-img="img/tela-cadastro.webp" data-h="1410">
+          <img src="img/tela-cadastro.webp" width="1440" height="1128" alt="Tela de cadastro do Nino com campos de e-mail e senha e um botão azul Crie sua conta, sobre um fundo de ondas verdes" data-i18n-alt="a_cadastro" loading="lazy">
+        </button>
+      </article>
+      <article class="prancha">
+        <div class="cab"><p class="credito">02 / 04</p><h2 data-i18n="t_planos">Nino: planos</h2></div>
+        <button class="obra" type="button" aria-haspopup="dialog" data-id="planos" data-img="img/tela-planos.webp" data-h="1971">
+          <img src="img/tela-planos.webp" width="1440" height="1577" alt="Tela de planos do Nino com o cartão do plano Básico, gratuito, e a lista de nove recursos incluídos" data-i18n-alt="a_planos" loading="lazy">
+        </button>
+      </article>
+      <article class="prancha">
+        <div class="cab"><p class="credito">03 / 04</p><h2 data-i18n="t_nino">Nino: site</h2></div>
+        <button class="obra" type="button" aria-haspopup="dialog" data-id="nino" data-img="img/tela-nino.webp" data-mais="img/tela-nino-2.webp img/tela-nino-3.webp" data-h="9754" data-alto="1">
+          <img src="img/tela-nino-capa.webp" width="1440" height="1000" alt="Página inicial do site do Nino, com mensagem de boas-vindas, o aplicativo no celular e os botões Experimente nosso app e Veja nossos planos" data-i18n-alt="a_nino" loading="lazy">
+        </button>
+      </article>
+      <article class="prancha">
+        <div class="cab"><p class="credito">04 / 04</p><h2 data-i18n="t_navbar">Barras de navegação</h2></div>
+        <button class="obra" type="button" aria-haspopup="dialog" data-id="navbar" data-img="img/tela-navbar.webp" data-h="2022">
+          <img src="img/tela-navbar.webp" width="890" height="1000" alt="Três barras de navegação em preto e vermelho, com ícones de início, pesquisa, curtidas, notificações e perfil" data-i18n-alt="a_navbar" loading="lazy">
+        </button>
+      </article>
   </section>
   <section class="artes" id="sites" hidden>
     <div class="sub">
@@ -445,7 +471,6 @@ body:has(.ficha[open]){overflow:hidden}
   "inicio": "Início",
   "sobre": "Sobre",
   "portfolio": "Portfólio",
-  "emBreve": "Em breve",
   "marca": "Marca de bolhas",
   "idioma": "Idioma",
   "ola": "Olá, sou",
@@ -461,6 +486,21 @@ body:has(.ficha[open]){overflow:hidden}
   "sitesDesc": "Sites que eu programei.",
   "hyperDesc": "Uma wiki que eu programei usando HTML, JS e CSS.",
   "visitar": "Visitar o site ↗",
+  "dicaTelas": "Clique em uma tela para ampliar",
+  "t_cadastro": "Nino: cadastro",
+  "d_cadastro": "Tela de cadastro do Nino, com campos de e-mail, senha e confirmação de senha, botão para criar a conta e atalho para o login.",
+  "a_cadastro": "Tela de cadastro do Nino com campos de e-mail e senha e um botão azul Crie sua conta, sobre um fundo de ondas verdes",
+  "t_planos": "Nino: planos",
+  "d_planos": "Tela de planos do Nino. O plano Básico é gratuito e lista os recursos incluídos, como bloqueio de jogos e aplicativos, limites de tempo diário, filtro de conteúdo e modo foco.",
+  "a_planos": "Tela de planos do Nino com o cartão do plano Básico, gratuito, e a lista de nove recursos incluídos",
+  "t_nino": "Nino: site",
+  "d_nino": "Design do site do Nino, um app de controle parental: apresentação do produto, minimalismo digital, depoimentos de outros pais e chamada para criar uma conta. Role para ver as três páginas: Início, Recursos e Por quê?.",
+  "a_nino2": "Página Recursos do site do Nino, com proteção online 24 horas, monitoramento parental, perfil único, o app no celular e o botão Cadastrar-se",
+  "a_nino3": "Página Por quê? do site do Nino, com os problemas causados pelo excesso de telas, notícias e estudos e o botão Cadastrar-se",
+  "a_nino": "Página inicial do site do Nino, com mensagem de boas-vindas, o aplicativo no celular e os botões Experimente nosso app e Veja nossos planos",
+  "t_navbar": "Barras de navegação",
+  "d_navbar": "Conjunto de barras de navegação para interface mobile, com três estados: padrão, indicador de notificação e seleção de borda. Paleta escura com acentos em vermelho para reforçar a hierarquia visual.",
+  "a_navbar": "Três barras de navegação em preto e vermelho, com ícones de início, pesquisa, curtidas, notificações e perfil",
   "sobreCredito": "Quem sou eu",
   "sobreDesc": "Designer de UI, concept artist e community manager em São Paulo.",
   "rQuem": "Quem sou",
@@ -534,7 +574,6 @@ body:has(.ficha[open]){overflow:hidden}
   "inicio": "Home",
   "sobre": "About",
   "portfolio": "Portfolio",
-  "emBreve": "Coming soon",
   "marca": "Bubble logo",
   "idioma": "Language",
   "ola": "Hi, I'm",
@@ -550,6 +589,21 @@ body:has(.ficha[open]){overflow:hidden}
   "sitesDesc": "Websites I coded.",
   "hyperDesc": "A wiki I coded using HTML, JS and CSS.",
   "visitar": "Visit the site ↗",
+  "dicaTelas": "Click a screen to enlarge",
+  "t_cadastro": "Nino: sign-up",
+  "d_cadastro": "Nino's sign-up screen, with email, password and password confirmation fields, a button to create the account and a shortcut to log in.",
+  "a_cadastro": "Nino sign-up screen with email and password fields and a blue Create your account button, over a green wave background",
+  "t_planos": "Nino: plans",
+  "d_planos": "Nino's plans screen. The Basic plan is free and lists what's included, such as game and app blocking, daily time limits, content filter and focus mode.",
+  "a_planos": "Nino plans screen with the free Basic plan card and a list of nine included features",
+  "t_nino": "Nino: website",
+  "d_nino": "Website design for Nino, a parental control app: product introduction, digital minimalism, reviews from other parents and a call to create an account. Scroll to see all three pages: Home, Features and Why Nino?.",
+  "a_nino2": "Nino website Features page, with 24-hour online protection, parental monitoring, a unique profile, the app on a phone and the Sign up button",
+  "a_nino3": "Nino website Why Nino? page, with the problems caused by too much screen time, news and studies, and the Sign up button",
+  "a_nino": "Nino website home page, with a welcome message, the app on a phone and the buttons Try our app and See our plans",
+  "t_navbar": "Navigation bars",
+  "d_navbar": "A set of navigation bars for a mobile interface, with three states: default, notification indicator and border selection. Dark palette with red accents to reinforce visual hierarchy.",
+  "a_navbar": "Three black and red navigation bars with home, search, likes, notifications and profile icons",
   "sobreCredito": "About me",
   "sobreDesc": "UI designer, concept artist and community manager based in São Paulo.",
   "rQuem": "Who I am",
@@ -655,6 +709,11 @@ body:has(.ficha[open]){overflow:hidden}
       document.getElementById('ficha-tempo').textContent=d.tempo||'';
       ficha.querySelector('dl').hidden=!d.tempo;  /* concept arts ainda sem ferramenta e tempo */
       img.width=1800; img.height=d.h; img.alt=T('a_'+d.id); img.src=d.img;
+      img.style.maxHeight=d.alto?'none':'';  /* página inteira: rola dentro da ficha */
+      ficha.querySelectorAll('.mais').forEach(function(e){e.remove()});  /* outras páginas do mesmo projeto, em sequência */
+      (d.mais?d.mais.split(' '):[]).forEach(function(src,i){
+        var m=new Image(); m.className='mais'; m.alt=T('a_'+d.id+(i+2)); m.src=src; img.parentNode.appendChild(m);
+      });
       ficha.showModal(); ficha.scrollTop=0;
     });
   });
