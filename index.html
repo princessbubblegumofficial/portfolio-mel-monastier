@@ -89,6 +89,7 @@ h1 em{display:block;font-weight:500;font-size:.46em;line-height:1.5;color:var(--
 .site h2{margin:0;font:700 clamp(28px,3.1vw,40px)/1.1 var(--titulo);text-transform:uppercase;text-wrap:balance;overflow-wrap:break-word}
 .site-desc{margin:0;max-width:46ch;line-height:1.5;font-weight:400;color:var(--muted)}
 .site .botao{margin-top:10px}
+.site+.site{margin-top:56px}
 
 /* Sobre: linhas com rótulo laranja à esquerda e conteúdo à direita */
 .dados{margin-top:16px;border-top:1px solid var(--linha);text-align:left}
@@ -389,10 +390,16 @@ body:has(.ficha[open]){overflow:hidden}
       <p class="abertura-desc" data-i18n="sitesDesc">Sites que eu programei.</p>
     </header>
     <article class="site">
-      <p class="credito">01 / 01</p>
+      <p class="credito">01 / 02</p>
       <h2>Hyperverse Cosmology</h2>
       <p class="site-desc" data-i18n="hyperDesc">Uma wiki que eu programei usando HTML, JS e CSS.</p>
       <a class="botao" href="https://hyperverse-cosmology.vercel.app/" target="_blank" rel="noopener" data-i18n="visitar">Visitar o site ↗</a>
+    </article>
+    <article class="site">
+      <p class="credito">02 / 02</p>
+      <h2>Casa Migalha</h2>
+      <p class="site-desc" data-i18n="cookieDesc">Site de uma loja fictícia de cookies artesanais, feito como exemplo de UI/UX. Apresenta a marca, o cardápio e os pedidos por WhatsApp.</p>
+      <a class="botao" href="https://site-de-cookies.vercel.app/" target="_blank" rel="noopener" data-i18n="visitar">Visitar o site ↗</a>
     </article>
   </section>
   <section class="artes" id="sobre" hidden>
@@ -485,6 +492,7 @@ body:has(.ficha[open]){overflow:hidden}
   "sitesCredito": "Programação",
   "sitesDesc": "Sites que eu programei.",
   "hyperDesc": "Uma wiki que eu programei usando HTML, JS e CSS.",
+  "cookieDesc": "Site de uma loja fictícia de cookies artesanais, feito como exemplo de UI/UX. Apresenta a marca, o cardápio e os pedidos por WhatsApp.",
   "visitar": "Visitar o site ↗",
   "dicaTelas": "Clique em uma tela para ampliar",
   "t_cadastro": "Nino: cadastro",
@@ -588,6 +596,7 @@ body:has(.ficha[open]){overflow:hidden}
   "sitesCredito": "Code",
   "sitesDesc": "Websites I coded.",
   "hyperDesc": "A wiki I coded using HTML, JS and CSS.",
+  "cookieDesc": "Website for a fictional artisanal cookie shop, made as a UI/UX example. It presents the brand, the menu and WhatsApp ordering.",
   "visitar": "Visit the site ↗",
   "dicaTelas": "Click a screen to enlarge",
   "t_cadastro": "Nino: sign-up",
