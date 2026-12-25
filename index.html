@@ -50,7 +50,7 @@ h1 em{display:block;font-weight:500;font-size:var(--m);line-height:1.3;color:var
 .ir{color:var(--fg);text-decoration:none}
 
 /* Artes digitais e Concept Art: abertura simples + uma prancha por arte (arte grande, título e detalhes) */
-.artes{padding-block:32px 110px}
+.artes{padding-block:32px 200px}  /* sobra para os botões flutuantes não cobrirem o fim */
 .sub{display:flex;flex-wrap:wrap;gap:8px 30px;margin-bottom:22px;color:var(--muted)}
 .sub a{color:inherit;text-decoration:none}
 .sub [aria-current]{color:var(--laranja)}
@@ -122,7 +122,7 @@ body:has(.ficha[open]){overflow:hidden}
 .ficha dt{font-size:var(--p);font-weight:700;letter-spacing:.12em;text-transform:uppercase;align-self:center;color:var(--laranja)}
 .ficha dd{margin:0}
 .ficha-arte{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-width:0}
-.ficha-arte img{display:block;width:100%;height:auto;max-height:calc(100vh - 34px);object-fit:contain}
+.ficha-arte img{display:block;width:100%;height:auto;max-height:calc(100vh - 100px);object-fit:contain}
 .ficha-arte .mais{max-height:none}
 .fechar{position:absolute;z-index:2;top:12px;right:12px;width:44px;height:44px;border-radius:4px;border:1px solid var(--linha);
   background:rgba(0,0,0,.75);color:var(--fg);font:400 var(--m)/1 var(--texto);cursor:pointer}
@@ -131,18 +131,51 @@ body:has(.ficha[open]){overflow:hidden}
 .pular{position:absolute;left:12px;top:12px;z-index:30;padding:12px 18px;background:var(--fg);color:#000;font-weight:600;text-decoration:none;transform:translateY(-200%)}
 .pular:focus{transform:none}
 .hero:focus,.artes:focus{outline:none}
-.subir{position:fixed;z-index:5;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(76px + env(safe-area-inset-bottom,0px));padding:10px 16px;border:1px solid var(--linha);border-radius:4px;background:#111;color:var(--fg);font:500 var(--p) var(--texto);cursor:pointer;transition:border-color .2s}
+.subir{padding:10px 16px;border:1px solid var(--linha);border-radius:4px;background:#111;color:var(--fg);font:500 var(--p) var(--texto);cursor:pointer;transition:border-color .2s}
 .subir:hover,.subir:focus-visible{border-color:var(--laranja)}
 
 /* Música */
-.som{position:fixed;z-index:5;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
-  display:flex;align-items:center;gap:10px;padding:11px 18px;border:1px solid var(--linha);border-radius:4px;
+.som{display:flex;justify-content:center;align-items:center;gap:10px;padding:11px 18px;border:1px solid var(--linha);border-radius:4px;
   background:#111;color:var(--fg);font:500 var(--p) var(--texto);cursor:pointer}
 .som i{display:flex;align-items:flex-end;gap:3px;height:14px}
 .som b{width:3px;height:5px;background:var(--laranja)}
 .som[aria-pressed="true"] b{animation:eq .7s ease-in-out infinite alternate}
 .som b:nth-child(2){animation-delay:-.45s}.som b:nth-child(3){animation-delay:-.2s}
 @keyframes eq{from{height:4px}to{height:14px}}
+
+/* Cabeçalho fixo: fundo só depois de rolar (::before cobre a largura toda) */
+html{scroll-padding-top:120px;overflow-x:clip}
+.topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+.topo::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;border-bottom:1px solid var(--linha);background:rgba(0,0,0,.92);opacity:0;pointer-events:none;transition:opacity .2s}
+.topo.rolou::before,.topo.aberto::before{opacity:1}
+a.marca{display:block}
+.marca svg{display:block;width:100%;height:100%}
+.hamb,.menu .menu-social{display:none}
+
+/* Botões flutuantes: uma coluna só, contato no canto */
+.flutua{position:fixed;z-index:5;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.flutua>*{min-width:44px;min-height:44px}
+.contato{display:flex;align-items:center;justify-content:center;gap:10px;padding:11px 18px;border:1px solid var(--linha);border-radius:4px;background:#111;color:var(--fg);font-weight:500;text-decoration:none}
+.contato svg,.baixar svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2}
+.contato:hover,.contato:focus-visible{border-color:var(--laranja)}
+.botao.baixar{display:inline-flex;align-items:center;gap:10px}
+.fim{flex-wrap:wrap;gap:18px}
+.botao:active,.contato:active,.som:active,.subir:active,.hamb:active,.pager button:active{transform:scale(.97)}
+
+/* Anterior e próximo: entre as categorias e dentro da ficha */
+.cats{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:72px;padding-top:28px;border-top:1px solid var(--linha);font-weight:600}
+.cats a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--fg);text-decoration:none;transition:color .2s}
+.cats a:hover,.cats a:focus-visible{color:var(--laranja)}
+.cats .depois{margin-left:auto}
+.cats .antes::before{content:"←"}
+.cats .depois::after{content:"→"}
+.cab h2,.site h2 a{cursor:pointer;transition:color .2s}
+.cab h2:hover,.site h2 a:hover,.site h2 a:focus-visible{color:var(--laranja)}
+.site h2 a{color:inherit;text-decoration:none}
+.pager{grid-column:1/-1;order:1;position:sticky;bottom:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-top:1px solid var(--linha);background:#161616}
+.pager button{min-width:44px;min-height:44px;padding:8px 14px;border:1px solid var(--linha);border-radius:4px;background:none;color:var(--fg);font:500 var(--p) var(--texto);cursor:pointer}
+.pager button:hover,.pager button:focus-visible{border-color:var(--laranja)}
+.pager button[aria-disabled="true"]{opacity:.35;cursor:default;border-color:var(--linha)}
 
 /* Passar o mouse (ou navegar pelo teclado): só cor laranja e um leve movimento */
 .menu a,.sub a,.social,.ir,.botao,.som,.subir,.obra,.fechar,.idiomas button{transition:color .2s,border-color .2s,outline-color .2s,transform .2s ease}
@@ -167,12 +200,28 @@ body:has(.ficha[open]){overflow:hidden}
   .ferramenta{grid-template-columns:minmax(0,1fr);padding:30px 22px}
   .ficha-caixa{grid-template-columns:minmax(0,1fr)}
   .ficha-arte{order:-1}
+  .ficha-arte img{max-height:none}
   .ficha-texto{padding:26px 22px}
   .ficha dl{padding-top:30px}
-  .som{padding:8px 14px}
-  .topo{grid-template-columns:1fr auto;grid-template-areas:"marca social" "menu menu";padding-block:20px}
+  html{scroll-padding-top:90px}
+  .topo{grid-template-columns:1fr auto auto;grid-template-areas:"marca social hamb";gap:12px;padding-block:14px}
   .marca{justify-self:start}
-  .menu{justify-content:center;gap:8px 26px}
+  .direita .social{display:none}
+  .idiomas button{min-width:44px;min-height:44px}
+  .hamb{grid-area:hamb;display:grid;place-content:center;gap:5px;width:44px;height:44px;padding:0;border:1px solid var(--linha);border-radius:4px;background:none;cursor:pointer}
+  .hamb i{display:block;width:20px;height:2px;background:var(--fg);transition:transform .2s,opacity .2s}
+  .aberto .hamb i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .aberto .hamb i:nth-child(2){opacity:0}
+  .aberto .hamb i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .menu{position:absolute;top:100%;left:0;right:0;flex-direction:column;flex-wrap:nowrap;gap:0;padding:6px 16px 10px;border:1px solid var(--linha);border-radius:4px;background:#0d0d0d;
+    max-height:calc(100vh - 90px);overflow:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
+  .aberto .menu{visibility:visible;opacity:1;transform:none}
+  .menu a,.menu .menu-social{display:flex;align-items:center;min-height:48px}
+  .menu a[aria-current]{color:var(--laranja);border-bottom-color:transparent}
+  .menu-aberto .flutua{visibility:hidden}
+  .flutua>*{width:44px;padding:0}
+  .flutua .so-largo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .hero{padding-bottom:200px}
   .hero{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:36px 100px;text-align:center}
   .figura{width:min(82%,340px)}
   .sobre{margin-inline:auto}
@@ -181,6 +230,8 @@ body:has(.ficha[open]){overflow:hidden}
   .sub{justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){
+  .menu,.hamb i,.topo::before,.subir,.cats a,.cab h2,.site h2 a{transition:none}
+  .botao:active,.contato:active,.som:active,.subir:active,.hamb:active,.pager button:active{transform:none}
   .menu a,.sub a,.social,.ir,.botao,.som,.obra,.fechar,.idiomas button{transition:none}
   .botao:hover,.obra:hover{transform:none}
   .ficha[open]{animation:none}
@@ -196,14 +247,16 @@ body:has(.ficha[open]){overflow:hidden}
 <div class="pagina">
   <a class="pular" href="#conteudo" data-i18n="pular">Pular para o conteúdo</a>
   <header class="topo">
-    <nav class="menu" aria-label="Menu">
+    <button class="hamb" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i><i></i></button>
+    <nav class="menu" id="menu" aria-label="Menu">
       <a href="#inicio" data-pagina="inicio" aria-current="page" data-i18n="inicio">Início</a>
       <a href="#sobre" data-pagina="sobre" data-i18n="sobre">Sobre</a>
       <a href="#artes-digitais" data-pagina="artes-digitais" data-i18n="portfolio">Portfólio</a>
+      <a class="menu-social" href="https://www.linkedin.com/in/mel-lima-monastier-coelho-10b433363" target="_blank" rel="noopener">LinkedIn</a>
     </nav>
-    <svg class="marca" viewBox="0 0 48 48" role="img" aria-label="Marca de bolhas" data-i18n-aria="marca">
+    <a class="marca" href="#inicio" aria-label="Início" title="Início" data-i18n-aria="inicio" data-i18n-title="inicio"><svg viewBox="0 0 48 48" aria-hidden="true">
       <circle cx="18" cy="31" r="14"/><circle cx="35" cy="17" r="8.5"/><circle cx="24" cy="6" r="4.5"/>
-    </svg>
+    </svg></a>
     <div class="direita">
       <div class="idiomas" role="group" aria-label="Idioma" data-i18n-aria="idioma">
         <button type="button" data-lang="pt" lang="pt-BR" aria-pressed="true">PT</button>
@@ -285,6 +338,7 @@ body:has(.ficha[open]){overflow:hidden}
       <h2>ibis Paint</h2>
       <p data-i18n="ibis">É a ferramenta que uso nestas artes. O ibis Paint X é um app de desenho da ibis inc., gratuito com compras opcionais, com milhares de pincéis, camadas com modos de mesclagem, estabilizador de traço e gravação do processo em timelapse.</p>
     </aside>
+    <nav class="cats" aria-label="Categorias do portfólio" data-i18n-aria="categorias"><a class="depois" href="#concept-art"><span>Concept Art</span></a></nav>
   </section>
 
   <section class="artes" id="concept-art" hidden>
@@ -339,6 +393,7 @@ body:has(.ficha[open]){overflow:hidden}
         <img src="img/d-cyber-4.webp" width="400" height="400" alt="" loading="lazy">
       </div>
     </article>
+    <nav class="cats" aria-label="Categorias do portfólio" data-i18n-aria="categorias"><a class="antes" href="#artes-digitais"><span data-i18n="artes">Artes digitais</span></a><a class="depois" href="#ui-ux"><span>UI &amp; UX</span></a></nav>
   </section>
   <section class="artes" id="ui-ux" hidden>
     <div class="sub">
@@ -395,6 +450,7 @@ body:has(.ficha[open]){overflow:hidden}
           <img src="img/tela-cookie.webp" width="1256" height="610" alt="Início do site da Casa Migalha, com fundo marrom escuro, um cookie recheado de chocolate com respingos de leite e calda, e o menu Início, Cardápio, Contato e Carrinho" data-i18n-alt="a_cookie" loading="lazy">
         </button>
       </article>
+    <nav class="cats" aria-label="Categorias do portfólio" data-i18n-aria="categorias"><a class="antes" href="#concept-art"><span>Concept Art</span></a><a class="depois" href="#sites"><span>Sites</span></a></nav>
   </section>
   <section class="artes" id="sites" hidden>
     <div class="sub">
@@ -410,18 +466,19 @@ body:has(.ficha[open]){overflow:hidden}
     </header>
     <article class="site">
       <p class="credito">01 / 02</p>
-      <h2>Hyperverse Cosmology</h2>
+      <h2><a href="https://hyperverse-cosmology.vercel.app/" target="_blank" rel="noopener">Hyperverse Cosmology</a></h2>
       <p class="site-desc" data-i18n="hyperDesc">Uma wiki que eu programei usando HTML, JS e CSS.</p>
       <a class="botao" href="https://hyperverse-cosmology.vercel.app/" target="_blank" rel="noopener" data-i18n="visitar">Visitar o site ↗</a>
     </article>
     <article class="site">
       <p class="credito">02 / 02</p>
-      <h2>Casa Migalha</h2>
+      <h2><a href="https://site-de-cookies.vercel.app/" target="_blank" rel="noopener">Casa Migalha</a></h2>
       <p class="site-tipo">Branding &amp; Web Design</p>
       <p class="site-desc" data-i18n="cookieDesc">Desenvolvimento de uma experiência digital para uma marca fictícia de cookies artesanais, incluindo identidade visual, direção de arte, design de interface, estruturação de cardápio e fluxo de pedidos.</p>
       <ul class="tags"><li>Branding</li><li>UI Design</li><li>UX Design</li><li>Web Design</li><li>Art Direction</li></ul>
       <a class="botao" href="https://site-de-cookies.vercel.app/" target="_blank" rel="noopener" data-i18n="visitar">Visitar o site ↗</a>
     </article>
+    <nav class="cats" aria-label="Categorias do portfólio" data-i18n-aria="categorias"><a class="antes" href="#ui-ux"><span>UI &amp; UX</span></a></nav>
   </section>
   <section class="artes" id="sobre" hidden>
     <header class="abertura">
@@ -450,7 +507,8 @@ body:has(.ficha[open]){overflow:hidden}
         <li><b data-i18n="p3t">Evolução constante</b><p data-i18n="p3d">Busco aprimorar minhas habilidades, aprender técnicas novas e acompanhar o mercado para entregar soluções cada vez melhores.</p></li>
       </ul></div>
     </div>
-    <div class="fim"><a class="botao" href="https://www.linkedin.com/in/mel-lima-monastier-coelho-10b433363" target="_blank" rel="noopener" data-i18n="falar">Falar comigo</a></div>
+    <div class="fim"><a class="botao" href="https://www.linkedin.com/in/mel-lima-monastier-coelho-10b433363" target="_blank" rel="noopener" data-i18n="falar">Falar comigo</a>
+      <a class="botao baixar" href="Mel-Lima-Resume-EN.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg><span data-i18n="baixar">Baixar currículo (em inglês)</span></a></div>
   </section>
 </div>
 
@@ -466,13 +524,17 @@ body:has(.ficha[open]){overflow:hidden}
       </dl>
     </div>
     <div class="ficha-arte"><img id="ficha-img" alt=""></div>
+    <div class="pager"><button type="button" class="ant" data-i18n="anterior">← Anterior</button><span id="ficha-pos" aria-live="polite"></span><button type="button" class="prox" data-i18n="proximo">Próximo →</button></div>
   </div>
 </dialog>
 
-<button class="subir" type="button" hidden data-i18n="topo">Voltar ao topo ↑</button>
+<div class="flutua">
+<button class="subir" type="button" hidden aria-label="Voltar ao topo" title="Voltar ao topo" data-i18n-aria="topo" data-i18n-title="topo"><span class="so-largo" data-i18n="topo">Voltar ao topo</span> <span aria-hidden="true">↑</span></button>
 <button class="som" id="som" type="button" aria-pressed="false">
-  <i aria-hidden="true"><b></b><b></b><b></b></i><span data-i18n="ligar">Ligar música</span>
+  <i aria-hidden="true"><b></b><b></b><b></b></i><span class="so-largo" data-i18n="ligar">Ligar música</span>
 </button>
+<a class="contato" href="https://www.linkedin.com/in/mel-lima-monastier-coelho-10b433363" target="_blank" rel="noopener" aria-label="Contato pelo LinkedIn" title="Contato pelo LinkedIn" data-i18n-aria="contatoAria" data-i18n-title="contatoAria"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H10l-6 5z"/></svg><span class="so-largo" data-i18n="contato">Contato</span></a>
+</div>
 
 <script>
 /* Troca de página pelo menu */
@@ -500,7 +562,14 @@ body:has(.ficha[open]){overflow:hidden}
     var p=document.querySelector('.hero:not([hidden]),.artes:not([hidden])');
     if(p){p.tabIndex=-1; p.focus();}
   });
-  function ver(){subir.hidden=window.scrollY<600}
+  var topo=document.querySelector('.topo'), hamb=topo.querySelector('.hamb');
+  function menu(abre){topo.classList.toggle('aberto',abre); document.body.classList.toggle('menu-aberto',abre); hamb.setAttribute('aria-expanded',abre)}
+  hamb.addEventListener('click',function(){menu(!topo.classList.contains('aberto'))});
+  document.addEventListener('click',function(e){if(!e.target.closest('.hamb')&&(!e.target.closest('.menu')||e.target.closest('a'))) menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&topo.classList.contains('aberto')){menu(false); hamb.focus()}});
+  topo.addEventListener('focusout',function(e){if(e.relatedTarget&&!e.relatedTarget.closest('.menu,.hamb')) menu(false)});
+  matchMedia('(min-width:801px)').addEventListener('change',function(){menu(false)});
+  function ver(){subir.hidden=window.scrollY<600; topo.classList.toggle('rolou',window.scrollY>8)}
   window.addEventListener('scroll',ver,{passive:true}); ver();
   subir.addEventListener('click',function(){
     window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
@@ -517,7 +586,12 @@ body:has(.ficha[open]){overflow:hidden}
   "inicio": "Início",
   "sobre": "Sobre",
   "portfolio": "Portfólio",
-  "marca": "Marca de bolhas",
+  "contato": "Contato",
+  "contatoAria": "Contato pelo LinkedIn",
+  "baixar": "Baixar currículo (em inglês)",
+  "anterior": "← Anterior",
+  "proximo": "Próximo →",
+  "categorias": "Categorias do portfólio",
   "idioma": "Idioma",
   "ola": "Olá, sou",
   "cargo": "Artista digital, UI Designer e Character Designer em São Paulo",
@@ -534,7 +608,7 @@ body:has(.ficha[open]){overflow:hidden}
   "cookieDesc": "Desenvolvimento de uma experiência digital para uma marca fictícia de cookies artesanais, incluindo identidade visual, direção de arte, design de interface, estruturação de cardápio e fluxo de pedidos.",
   "visitar": "Visitar o site ↗",
   "pular": "Pular para o conteúdo",
-  "topo": "Voltar ao topo ↑",
+  "topo": "Voltar ao topo",
   "dicaTelas": "Clique em uma tela para ampliar",
   "t_cadastro": "Nino: cadastro",
   "d_cadastro": "Tela de cadastro do Nino, com campos de e-mail, senha e confirmação de senha, botão para criar a conta e atalho para o login.",
@@ -628,7 +702,12 @@ body:has(.ficha[open]){overflow:hidden}
   "inicio": "Home",
   "sobre": "About",
   "portfolio": "Portfolio",
-  "marca": "Bubble logo",
+  "contato": "Contact",
+  "contatoAria": "Contact on LinkedIn",
+  "baixar": "Download Résumé",
+  "anterior": "← Previous",
+  "proximo": "Next →",
+  "categorias": "Portfolio categories",
   "idioma": "Language",
   "ola": "Hi, I'm",
   "cargo": "Digital artist, UI Designer and Character Designer based in São Paulo",
@@ -645,7 +724,7 @@ body:has(.ficha[open]){overflow:hidden}
   "cookieDesc": "Development of a digital experience for a fictional artisanal cookie brand, including visual identity, art direction, interface design, menu structure and ordering flow.",
   "visitar": "Visit the site ↗",
   "pular": "Skip to content",
-  "topo": "Back to top ↑",
+  "topo": "Back to top",
   "dicaTelas": "Click a screen to enlarge",
   "t_cadastro": "Nino: sign-up",
   "d_cadastro": "Nino's sign-up screen, with email, password and password confirmation fields, a button to create the account and a shortcut to log in.",
@@ -763,8 +842,12 @@ body:has(.ficha[open]){overflow:hidden}
 /* Ficha da arte: abre ao clicar; fecha no X, no Esc ou clicando fora */
 (function(){
   var ficha=document.getElementById('ficha'), img=document.getElementById('ficha-img');
-  document.querySelectorAll('.obra').forEach(function(obra){
-    obra.addEventListener('click',function(){
+  var atual, lista, ant=ficha.querySelector('.ant'), prox=ficha.querySelector('.prox');
+  function abrir(obra){
+    atual=obra; lista=Array.from(obra.closest('section').querySelectorAll('.obra'));  /* mesma categoria, na ordem da página */
+    var n=lista.indexOf(obra);
+    ant.setAttribute('aria-disabled',n===0); prox.setAttribute('aria-disabled',n===lista.length-1);
+    document.getElementById('ficha-pos').textContent=(n+1)+' / '+lista.length;
       var d=obra.dataset;
       document.getElementById('ficha-titulo').textContent=T('t_'+d.id);
       document.getElementById('ficha-desc').textContent=T('d_'+d.id);
@@ -776,8 +859,16 @@ body:has(.ficha[open]){overflow:hidden}
       (d.mais?d.mais.split(' '):[]).forEach(function(src,i){
         var m=new Image(); m.className='mais'; m.alt=T('a_'+d.id+(i+2)); m.src=src; img.parentNode.appendChild(m);
       });
-      ficha.showModal(); ficha.scrollTop=0;
-    });
+      if(!ficha.open) ficha.showModal();
+      ficha.scrollTop=0;
+  }
+  function andar(passo){var o=lista[lista.indexOf(atual)+passo]; if(o) abrir(o)}
+  ant.addEventListener('click',function(){andar(-1)});
+  prox.addEventListener('click',function(){andar(1)});
+  ficha.addEventListener('keydown',function(e){if(e.key==='ArrowLeft') andar(-1); if(e.key==='ArrowRight') andar(1)});
+  document.querySelectorAll('.obra').forEach(function(obra){
+    obra.addEventListener('click',function(){abrir(obra)});
+    var t=obra.parentNode.querySelector('.cab h2'); if(t) t.addEventListener('click',function(){abrir(obra)});
   });
   ficha.querySelector('.fechar').addEventListener('click',function(){ficha.close()});
   ficha.addEventListener('click',function(e){if(e.target===ficha) ficha.close()});
